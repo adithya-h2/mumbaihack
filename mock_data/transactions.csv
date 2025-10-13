@@ -1,0 +1,296 @@
+transaction_id,user_id,timestamp,amount,merchant,category,raw_text,source
+cf0d505d-ef48-4f91-bd8c-b18e596cbe0a,ali,2025-09-13T12:56:00,-1463.25,Course,education,,demo
+10fd26f2-a559-47e0-b8d0-f87d949d7f8d,ali,2025-09-13T16:23:00,-1874.76,Lab Test,healthcare,,demo
+e1eca767-7d7e-46e8-a5bd-32446c1a5dae,ali,2025-09-14T21:07:00,-1099.17,Local Store,shopping,,demo
+e8314b57-6d23-4e46-ad6e-5bf3abb632d2,ali,2025-09-15T22:03:00,-251.87,Zomato,food,,demo
+fafb73df-7396-46a8-a087-0371b3c314f3,ali,2025-09-16T07:00:00,2523.72,Cashback,education,,demo
+cc9e6cc5-d39a-4a77-a12a-0bba4bd51c78,ali,2025-09-16T16:46:00,-466.8,Uber,transport,,demo
+99e4cb8b-5c39-457c-8698-cecddc4fe6a8,ali,2025-09-16T12:14:00,-765.25,Salary,income,,demo
+6d787466-42bf-43ed-bc99-d1e944488dd0,ali,2025-09-17T07:31:00,-55.08,Mobile,bills,,demo
+53a2e376-2925-4078-a6a1-2bb893cfbeea,ali,2025-09-17T19:50:00,-1704.75,Uber,transport,,demo
+818d153b-78df-4fb7-9012-e2421a60774b,ali,2025-09-18T10:58:00,-1930.35,Doctor,healthcare,,demo
+5102de4e-5942-4e94-9b92-b25117cbb0bb,ali,2025-09-18T07:08:00,-1557.57,McDonald's,food,,demo
+d582c14f-9e47-43cf-aa8f-b3664c8d325e,ali,2025-09-19T19:05:00,-129.27,Stationery,education,,demo
+63efdff6-4c92-4e7c-ade1-4f25965915b2,ali,2025-09-19T21:16:00,-203.42,Amazon,shopping,,demo
+d0459497-9173-492b-b8af-223a650e50cb,ali,2025-09-19T14:40:00,3231.24,Gig Payment,healthcare,,demo
+8abff83a-d55b-4c63-8974-be3b965ab090,ali,2025-09-20T23:42:00,-423.17,Gig Payment,income,,demo
+22288c24-af0f-4604-a4a7-3d19120e8c54,ali,2025-09-20T17:06:00,-1985.82,Salary,income,,demo
+000f7f5b-c4c4-48a2-a48d-f844f9334952,ali,2025-09-20T21:46:00,-1437.16,Internet,bills,,demo
+fa51d381-a4a9-4a1e-bca0-5130610f1bd6,ali,2025-09-21T09:06:00,-1299.95,Uber,transport,,demo
+7286db58-f068-45d5-a392-b40b97fd25b1,ali,2025-09-21T22:00:00,-1839.16,Pharmacy,healthcare,,demo
+384301e4-419b-427a-af5b-5f16ca699068,ali,2025-09-22T12:52:00,-1504.57,Water,bills,,demo
+a491a4ba-474a-41a1-a55d-74cd68cc66e3,ali,2025-09-23T07:52:00,2661.78,Freelance,bills,,demo
+5f9f44f8-5bd9-472a-96eb-dba80ada04d4,ali,2025-09-23T21:18:00,-1951.47,Freelance,income,,demo
+bb44df8e-2f2a-448b-9263-9c67f3937058,ali,2025-09-23T20:15:00,-1015.98,Zomato,food,,demo
+4ae4dd33-73f1-4246-b391-a6e35eabba61,ali,2025-09-24T06:17:00,-1819.59,Bus,transport,,demo
+ec91198f-2049-4655-ad9d-7caebefc6e2a,ali,2025-09-25T22:40:00,-1248.12,Flipkart,shopping,,demo
+cae0abbf-e032-4401-bbd8-b493590d49b7,ali,2025-09-25T17:49:00,-1190.02,Netflix,entertainment,,demo
+04a4d349-37f6-42ca-8c80-e1a078fd1fe5,ali,2025-09-26T19:53:00,-748.49,Water,bills,,demo
+f4466fc0-5bd3-40ae-be6d-6adea394e1fb,ali,2025-09-27T22:58:00,-1581.15,Pharmacy,healthcare,,demo
+76f8b753-189b-4267-b286-deb129fe8352,ali,2025-09-27T13:03:00,-1432.55,Gaming,entertainment,,demo
+55224abd-0ff3-41cc-abfc-60b603870ea9,ali,2025-09-27T08:31:00,-776.91,Cafe Coffee Day,food,click this link to claim reward,demo
+2951c178-ea24-48a2-b57d-b6f9553d6a62,ali,2025-09-28T21:18:00,3837.03,Salary,shopping,,demo
+69bf16a9-b0db-411b-b273-13de0b615c3a,ali,2025-09-28T06:57:00,-1288.03,Bus,transport,,demo
+6177ef93-0ef9-4825-95ae-242a9bdcf436,ali,2025-09-29T22:32:00,1474.46,Freelance,bills,,demo
+e44dc605-e80c-41c1-ba47-e0db7fdcd447,ali,2025-09-29T08:09:00,-1254.61,Movie Theater,entertainment,,demo
+605d3a85-4172-42ed-a66b-2f952ad192b2,ali,2025-09-30T07:10:00,-1155.86,Uber,transport,,demo
+157e954b-8f63-4c3f-a45c-e69a5fda01e3,ali,2025-09-30T19:43:00,-339.98,Hospital,healthcare,,demo
+6bd16bc0-a28f-4431-a0ba-685c5f51cbb5,ali,2025-10-01T20:26:00,2613.68,Refund,bills,,demo
+3cfa1c58-c323-4f48-977d-45282d98a59a,ali,2025-10-01T19:21:00,-1000.1,Electricity,bills,,demo
+76f35a50-3ea8-4fda-bf1e-90d3e5b5cafb,ali,2025-10-02T20:30:00,-1827.88,Internet,bills,,demo
+d81ab769-97f5-4861-b9fa-f5434a4d1d00,ali,2025-10-03T12:46:00,-508.0,Netflix,entertainment,,demo
+f75a459e-43b7-4257-a183-ecf916e44a9c,ali,2025-10-03T18:22:00,-289.35,Petrol Pump,transport,,demo
+678bc7c7-977e-45e9-aea1-8e8bbb8dea90,ali,2025-10-03T07:57:00,-877.2,Metro,transport,,demo
+a0eb7c47-d2f8-4bb8-8d70-d3efc2b31762,ali,2025-10-04T23:57:00,3555.38,Refund,transport,,demo
+c28e9707-0197-4481-9cab-34634a4bebe6,ali,2025-10-04T11:17:00,-1090.23,Pharmacy,healthcare,,demo
+8022a51c-4e0a-43f9-bab3-f47faa8cd2ba,ali,2025-10-05T16:13:00,-1352.35,Internet,bills,,demo
+83ca08d0-860e-4aa3-ba5f-0ef22a232fd9,ali,2025-10-06T17:32:00,-1425.54,Pharmacy,healthcare,,demo
+427d3a49-a10c-4735-b9ea-3b17e54fd190,ali,2025-10-06T21:34:00,-1286.02,Course,education,,demo
+95cca328-6867-4edb-9d15-08a82e651e98,ali,2025-10-06T08:19:00,-788.01,Freelance,income,,demo
+900c6fbd-6c09-4892-988b-88c3a6046aa6,ali,2025-10-07T08:52:00,-1664.77,Freelance,income,,demo
+bfa26aba-2d50-4a36-ab22-56713b88bef5,ali,2025-10-07T12:15:00,-552.24,Hospital,healthcare,,demo
+b417d705-ae91-455d-ae0e-95599424a3f6,ali,2025-10-08T19:48:00,-1016.88,Spotify,entertainment,,demo
+78abc0dc-13fb-4f8a-9ffe-195cbb035b89,ali,2025-10-09T20:14:00,-1626.84,Hospital,healthcare,,demo
+45519c7f-b202-4c13-aa81-d29bdf621321,ali,2025-10-10T23:04:00,-1037.8,Internet,bills,,demo
+e0e410e4-20cc-4556-a2b1-4e90c629e2b9,ali,2025-10-10T07:13:00,-807.81,Amazon Prime,entertainment,,demo
+ea9b6488-dcc5-438e-a160-83fbe4598d2a,ali,2025-10-11T23:14:00,-1479.02,Auto Rickshaw,transport,,demo
+a332bfe9-298b-4fbf-92b3-71e2578d1a36,ali,2025-10-12T06:46:00,-193.02,Amazon Prime,entertainment,,demo
+b3bf43c2-3d3b-4d0c-bcfd-6e1751bfd862,ali,2025-10-12T08:40:00,-1474.7,Internet,bills,,demo
+307cb2c8-1b9b-48b9-b0cf-a3b9aee7fedf,ali,2025-10-12T19:43:00,-457.11,Gaming,entertainment,,demo
+dd8a97ca-d364-492c-a122-4b3c1e7b7a89,priya,2025-09-13T13:00:00,-546.62,Myntra,shopping,unauthorized transaction detected,demo
+1947b6e3-8635-42ac-8802-e5233615d864,priya,2025-09-13T12:32:00,-140.78,Local Restaurant,food,,demo
+0bf06173-4ffe-4462-8da2-ac79c3b48e40,priya,2025-09-14T22:21:00,-748.62,Auto Rickshaw,transport,,demo
+4d4fc117-e694-4b4e-8864-5ff3cd2f8009,priya,2025-09-14T07:40:00,-207.0,Netflix,entertainment,,demo
+d0ca7d95-1f8b-4747-bcae-7efcf3841f55,priya,2025-09-15T23:22:00,-1743.36,Spotify,entertainment,,demo
+2eb58910-f66d-4c80-b99b-f3c1be40d818,priya,2025-09-15T18:35:00,-1236.67,Petrol Pump,transport,,demo
+e0e8adcf-1da9-41a4-aebc-780904b4f3ca,priya,2025-09-16T23:45:00,871.49,Salary,food,,demo
+13a11112-b84b-4cf0-8526-a579d52db3c8,priya,2025-09-16T08:39:00,3547.71,Cashback,food,,demo
+a46961ff-7101-49b9-bc1d-2b78f6ca60f8,priya,2025-09-17T17:24:00,-1405.32,Flipkart,shopping,,demo
+e462a790-aa91-4e7b-9a7c-f23d19f1a0aa,priya,2025-09-18T22:52:00,-1876.05,Books,education,,demo
+b10c5035-0b62-4c11-822c-c5d3b6d2bf67,priya,2025-09-19T06:48:00,-518.7,Local Store,shopping,OTP required for verification,demo
+7e7c4b63-e719-4108-bf04-d966876054a5,priya,2025-09-19T23:47:00,-955.01,Bus,transport,your account will be suspended,demo
+ea3d025f-6d0a-439c-93ff-d3f45e34d08e,priya,2025-09-19T21:14:00,-440.72,Auto Rickshaw,transport,,demo
+b3ca1d66-4e44-4a1e-a7fb-ef2f639736ee,priya,2025-09-20T09:38:00,-1078.78,Myntra,shopping,,demo
+ad2a73eb-2e22-4d2d-a17b-9db8aa55032b,priya,2025-09-20T12:55:00,-1970.75,Lab Test,healthcare,,demo
+8ea40c50-6feb-446b-bce6-67e2bb2e1c1b,priya,2025-09-20T20:23:00,-478.87,Domino's,food,click this link to claim reward,demo
+4d4dd1b3-fe76-4dde-bc96-44b5d12c7128,priya,2025-09-21T22:57:00,3316.55,Cashback,shopping,,demo
+4a01ee3f-e89c-4082-b65e-a6235cb75da1,priya,2025-09-21T17:17:00,-503.88,Lab Test,healthcare,,demo
+cf4b9917-1b07-4f03-850e-ea479715c3ba,priya,2025-09-21T21:19:00,-773.25,Uber,transport,,demo
+794fc49d-9df1-4095-8865-35c5c65b6ce2,priya,2025-09-22T20:27:00,-1783.61,Spotify,entertainment,,demo
+302ecae6-b130-434b-b4d1-72d213f380bd,priya,2025-09-22T07:25:00,-401.92,Refund,income,,demo
+8b0b64b1-a5bb-4039-908e-727af349da93,priya,2025-09-23T13:40:00,-1856.14,Uber,transport,,demo
+0e683826-d5d2-4202-955a-23853fe36f8b,priya,2025-09-24T09:40:00,-261.84,Refund,income,,demo
+657fa9e5-c5c7-4ee9-b5ae-4c4963c87448,priya,2025-09-25T10:14:00,-1270.45,Spotify,entertainment,,demo
+c2e19508-601d-4626-a062-a33f19f791f5,priya,2025-09-25T23:01:00,-1926.06,Books,education,,demo
+970a4d78-a1ca-4014-8c6c-ec3f183bff71,priya,2025-09-26T10:04:00,-773.76,Hospital,healthcare,,demo
+f2503548-449f-49a8-9152-c6af22b4ad26,priya,2025-09-26T06:56:00,-147.71,McDonald's,food,click this link to claim reward,demo
+adccc23c-e5ba-40d7-bb31-68c4ecdc9539,priya,2025-09-27T06:13:00,-1335.88,Books,education,,demo
+985ec7c7-f94a-4ee5-8e52-5a1364e5cb4d,priya,2025-09-28T16:12:00,-1953.68,Pharmacy,healthcare,,demo
+7f0dd840-afd4-4e45-9ae7-87df114254c7,priya,2025-09-28T23:20:00,759.89,Refund,shopping,,demo
+906d9632-3a8c-4047-922c-e669a7763b61,priya,2025-09-28T17:10:00,-511.72,Refund,income,,demo
+dee1099a-c1dd-429f-b2eb-480b77bf7fe9,priya,2025-09-29T08:24:00,-545.55,Swiggy,food,OTP required for verification,demo
+3f174793-759c-4186-880c-c0a706eba0ad,priya,2025-09-30T09:29:00,-540.27,Stationery,education,,demo
+e139e6c3-0224-4533-9aca-b15feb194f82,priya,2025-09-30T16:11:00,-630.76,Auto Rickshaw,transport,,demo
+be6abb06-a8ce-431d-b0c7-0c2d4bbce599,priya,2025-10-01T14:25:00,-1197.44,Big Bazaar,shopping,,demo
+479e0c15-50e0-41ee-a186-1e2e853f5c68,priya,2025-10-02T14:14:00,-73.19,Course,education,,demo
+5c1cfe17-a4e8-4853-88bb-76eaebe68c38,priya,2025-10-03T23:35:00,-997.91,Auto Rickshaw,transport,,demo
+114ed886-68a8-401d-9df3-abb9ec9e7b48,priya,2025-10-03T12:06:00,-1293.46,Netflix,entertainment,,demo
+b0ccc055-a043-427c-a96b-d4c8157d4a57,priya,2025-10-03T08:34:00,-1923.36,Auto Rickshaw,transport,,demo
+5e0c45c3-6a38-45f9-b5fc-d069608ff941,priya,2025-10-04T17:54:00,-195.16,Flipkart,shopping,your account will be suspended,demo
+e2bc1f03-a110-4fec-bd2a-487aa1f9d8e6,priya,2025-10-04T16:31:00,-1677.89,Big Bazaar,shopping,,demo
+a8942a83-e18c-445f-bbf2-425db83e8566,priya,2025-10-04T16:09:00,-1930.69,Pharmacy,healthcare,,demo
+9a1f6fb0-9e22-4239-abc3-324e2ac517c9,priya,2025-10-05T08:51:00,-1724.99,Petrol Pump,transport,,demo
+009d82a3-c0b1-447b-ad69-f274a76a34e7,priya,2025-10-05T18:18:00,-324.94,Pharmacy,healthcare,,demo
+d0dc3fe1-3fcc-4452-ba8a-7fca1353dffb,priya,2025-10-06T17:27:00,-797.4,Hospital,healthcare,,demo
+150b45dc-098e-4670-8fe5-afb087970c12,priya,2025-10-06T20:59:00,-1230.64,Water,bills,,demo
+8d739c2a-f995-4348-8adc-6830d3b29e19,priya,2025-10-07T07:52:00,-637.36,Gig Payment,income,verify your UPI PIN immediately,demo
+df5fb05f-6930-476c-bb08-b5a1448f56d8,priya,2025-10-07T21:49:00,-115.08,Uber,transport,,demo
+d8ae76fb-48be-4346-9b81-23a7fb8e53c3,priya,2025-10-07T09:41:00,-744.37,Stationery,education,,demo
+391f127c-b956-48b0-a1e1-1dbb71ae7abf,priya,2025-10-08T09:50:00,-378.72,Course,education,,demo
+d65b51e4-e968-4606-9515-531a04732199,priya,2025-10-09T20:21:00,-169.6,Gas,bills,,demo
+ac0703a3-55f2-4757-8a63-a00b89a6fa66,priya,2025-10-09T10:29:00,3704.17,Salary,food,,demo
+c4312c0f-e248-4b0e-aea2-47aa524d3be8,priya,2025-10-09T08:48:00,-629.47,Metro,transport,,demo
+cfa66e31-527d-4d01-a9ad-917a2f265eb4,priya,2025-10-10T09:08:00,-964.11,Pharmacy,healthcare,urgent payment required,demo
+4721a005-a3ff-4c55-a846-8c51c7a97c55,priya,2025-10-11T16:18:00,-972.76,Amazon Prime,entertainment,,demo
+459125b0-7f5b-42ad-80d6-6efdd54b3855,priya,2025-10-11T12:12:00,-1449.45,Cashback,income,,demo
+b1f1615e-01e1-4930-a262-0e7aa3343eb6,priya,2025-10-11T20:20:00,-1206.68,Amazon,shopping,,demo
+af8cd0d6-9f13-4e49-a537-ef80c2166549,priya,2025-10-12T20:57:00,-550.55,Myntra,shopping,,demo
+dbef7c42-b6a7-4095-8d53-e265ca2a11fc,priya,2025-10-12T08:17:00,-436.46,Refund,income,,demo
+9c276567-e742-4c66-b9b7-af9633dfb5e0,riya,2025-09-13T23:26:00,3090.15,Gig Payment,healthcare,,demo
+f3fdb9b8-7686-417e-90eb-358aa9b25af0,riya,2025-09-14T09:16:00,-247.38,McDonald's,food,click this link to claim reward,demo
+d0715d74-987b-4262-ad87-9985b61badef,riya,2025-09-15T08:32:00,-1659.05,Amazon Prime,entertainment,,demo
+c58549cf-5c0d-42a2-950f-78983221c084,riya,2025-09-15T15:34:00,-378.15,Bus,transport,,demo
+e3b0e7c4-24b9-4bb6-9507-1a1de9a9ec92,riya,2025-09-16T08:56:00,-902.25,Books,education,,demo
+c62c6683-1966-4e6b-90b9-5ff43c23d3c8,riya,2025-09-16T19:12:00,-1299.25,Amazon Prime,entertainment,,demo
+1241c75c-a131-48db-9260-48411e84dbee,riya,2025-09-17T17:52:00,-718.14,Mobile,bills,,demo
+2b5f3662-5f77-41b4-ab81-c867d91809c9,riya,2025-09-17T12:43:00,-1125.83,Internet,bills,,demo
+ebb45936-5dca-406b-9798-e06328454898,riya,2025-09-18T11:57:00,-1790.57,Swiggy,food,,demo
+a5da9973-7957-4331-8d4b-b97ae89878de,riya,2025-09-18T15:03:00,-1255.29,Local Store,shopping,,demo
+c212cfc9-2862-44a4-8dd3-c0d3fa53f0b0,riya,2025-09-18T10:07:00,-841.97,McDonald's,food,,demo
+f61531c7-dd42-451e-a70f-4865406e6b86,riya,2025-09-19T21:16:00,-623.47,Local Store,shopping,,demo
+8b36d220-7df5-4d15-82c4-42909222faef,riya,2025-09-20T21:27:00,-1319.79,Stationery,education,,demo
+6c7473dd-9df0-4308-9d46-47af71640ddb,riya,2025-09-20T13:14:00,-959.77,Course,education,,demo
+afbd3e65-8245-4b78-8bec-f040f22ad814,riya,2025-09-21T14:42:00,-245.42,Lab Test,healthcare,,demo
+50a45f31-3ed4-4351-b30f-d4f2c717e6e0,riya,2025-09-22T20:44:00,-1370.98,Flipkart,shopping,,demo
+06085759-3349-4984-a0be-58f0eb5dcab1,riya,2025-09-22T19:58:00,-1168.66,Movie Theater,entertainment,,demo
+8e0c4072-66b3-4726-a74e-dd57c2a467c0,riya,2025-09-23T11:34:00,-1886.63,Doctor,healthcare,,demo
+5915e475-dc71-444b-9fa5-846db2222d1e,riya,2025-09-24T13:30:00,-1285.06,Uber,transport,,demo
+7921fa86-5bf5-49da-b9a0-d3f3f91b989a,riya,2025-09-25T14:43:00,-689.01,Netflix,entertainment,,demo
+9a3c73b1-23e4-4c4c-a1ce-cc2ee2f97bef,riya,2025-09-25T09:48:00,-1879.74,Electricity,bills,,demo
+13a343c2-2727-4b89-b91c-fb8aab708461,riya,2025-09-26T16:51:00,-402.79,Pharmacy,healthcare,,demo
+67e5ed46-69c7-44d8-a58b-2607ce511b81,riya,2025-09-26T18:44:00,-61.68,Salary,income,,demo
+f4e202e2-70bb-495a-8b58-3dca8e4e4539,riya,2025-09-27T23:08:00,-1741.15,Water,bills,,demo
+6f773a87-0174-4657-8b49-42a2bd60248e,riya,2025-09-27T14:41:00,-436.01,Auto Rickshaw,transport,,demo
+0738b37e-055a-4a63-8478-5dbd91dba45d,riya,2025-09-28T12:54:00,-126.78,Electricity,bills,,demo
+7645618f-24e8-4805-bebf-df6b9ff1cf48,riya,2025-09-29T11:25:00,-157.02,Course,education,,demo
+f8b53f61-e5de-4109-a592-d9e6365fc7b8,riya,2025-09-30T14:57:00,-573.23,Books,education,,demo
+a50449e2-9a82-48eb-a376-aaaa03846e84,riya,2025-09-30T08:22:00,-1733.78,Domino's,food,,demo
+1d3ea9e9-bbb2-48d7-b731-a5e951b3c656,riya,2025-09-30T16:03:00,3985.91,Freelance,income,,demo
+24d89185-1f3e-45d4-9f8a-5bce17fbc1fb,riya,2025-10-01T17:17:00,-1819.62,Doctor,healthcare,,demo
+69370c61-479b-4adb-8918-2ccc5f9389c6,riya,2025-10-01T11:09:00,-1995.12,Metro,transport,,demo
+c3908646-8809-454d-acab-ed76e16d6427,riya,2025-10-02T21:13:00,1569.6,Salary,healthcare,,demo
+2fefd576-a95d-45b9-8e67-0a4aa4a6ace5,riya,2025-10-02T07:06:00,3227.29,Freelance,entertainment,,demo
+e92ed974-0d2f-4ca2-8ae3-61d7ae383dc5,riya,2025-10-03T12:50:00,-213.9,Big Bazaar,shopping,,demo
+1ea82567-64c7-4a83-a701-080b7f8d602c,riya,2025-10-03T21:41:00,3821.28,Salary,entertainment,,demo
+53a93894-c98b-48ba-bf04-16e0a49631e1,riya,2025-10-03T16:27:00,-1704.99,Zomato,food,,demo
+0e44242e-35fb-41ab-9d3b-00eca29a2a57,riya,2025-10-04T21:52:00,-553.43,Myntra,shopping,,demo
+c9fbc400-bdad-40a6-9905-6020cf2a3277,riya,2025-10-05T08:58:00,-332.67,Metro,transport,,demo
+ce4b3531-1165-4d66-8e2e-430d716860cb,riya,2025-10-05T11:30:00,-1356.19,McDonald's,food,,demo
+53e6a741-6e5c-4144-a2a0-ea7f4764e05a,riya,2025-10-05T08:05:00,-749.13,Swiggy,food,,demo
+bd2e4786-2a57-4457-8e12-0b0438b11467,riya,2025-10-06T14:04:00,-1182.21,Myntra,shopping,,demo
+5d4d2281-5011-40f9-a7b2-e4cb8b722ed2,riya,2025-10-06T08:18:00,-1063.06,Netflix,entertainment,,demo
+da16147b-b5ae-4f98-adb7-a5eabab1308e,riya,2025-10-07T07:57:00,-984.45,Spotify,entertainment,click this link to claim reward,demo
+0b8bdbb3-07df-4fcc-851a-63ae3bcf58f2,riya,2025-10-08T21:34:00,-777.21,Pharmacy,healthcare,,demo
+d3f82f69-02dc-43c6-a081-ae4c42bdf7be,riya,2025-10-09T22:20:00,1068.88,Cashback,education,,demo
+cba29abb-6e63-46d7-8d95-b14ae50af8e7,riya,2025-10-09T10:23:00,-1050.35,Movie Theater,entertainment,,demo
+b72ab0ad-7019-40ff-a795-8ea9bc697c50,riya,2025-10-10T16:37:00,-94.45,Big Bazaar,shopping,,demo
+c6f085d2-385b-4c61-9d18-6ae56001cc8f,riya,2025-10-10T08:11:00,-590.64,Water,bills,,demo
+29bf26b6-8300-4dd2-9966-7c90129e1e4d,riya,2025-10-11T18:10:00,4857.49,Gig Payment,food,,demo
+f85d3f2c-86f0-4318-b34b-aa874a907cdb,riya,2025-10-12T20:57:00,-1219.56,Hospital,healthcare,,demo
+6c92f787-cc4e-4683-94cd-8ea34b5afb0a,riya,2025-10-12T23:54:00,-1081.05,Uber,transport,,demo
+b23ab446-4c7a-4e98-8fe2-612294a5b5d3,riya,2025-10-12T08:45:00,-1847.56,Electricity,bills,,demo
+dd0c66bb-468e-46ab-9f5f-e65eae13310b,suresh,2025-09-13T12:46:00,-1995.04,Movie Theater,entertainment,,demo
+5633612c-9ab3-4acf-87b4-781c05c29249,suresh,2025-09-13T16:17:00,-1188.71,Tuition,education,,demo
+49c31e81-40ea-4ab6-9513-e4e9a2639631,suresh,2025-09-14T21:52:00,-1019.24,Amazon,shopping,,demo
+519863a6-e357-4d18-ac65-8222f8ca0e31,suresh,2025-09-14T21:55:00,-1484.8,Netflix,entertainment,,demo
+750c632c-e30e-457c-8efb-198e6aa7c6e5,suresh,2025-09-15T09:35:00,4544.72,Refund,bills,,demo
+1198e343-851c-4f76-a385-139f2ad9e2cf,suresh,2025-09-16T21:00:00,-761.46,Refund,food,urgent payment required,demo
+36733a63-8c9a-41df-9a0e-3048f7e6604b,suresh,2025-09-16T07:33:00,-287.16,Myntra,shopping,,demo
+3d2cd615-1d50-468f-95d0-845b42348a3d,suresh,2025-09-16T07:30:00,-788.99,Cafe Coffee Day,food,,demo
+b39f4d8d-7b74-499f-b1f6-1edfde4d73ed,suresh,2025-09-17T15:11:00,-1380.65,Refund,income,,demo
+b1541afe-f950-4bd0-9cae-bcd31476e440,suresh,2025-09-17T18:37:00,-1794.92,Cashback,income,,demo
+09a77a0e-2a7d-494d-bb04-a65f420182f1,suresh,2025-09-18T08:03:00,-660.61,Flipkart,shopping,unauthorized transaction detected,demo
+0796e2bf-8208-4d77-a87d-9954e0d29089,suresh,2025-09-19T11:06:00,4322.3,Salary,shopping,,demo
+d6a8e8ba-aeaf-4461-abf9-bb8198754cce,suresh,2025-09-19T10:17:00,3980.74,Gig Payment,education,,demo
+4d1371ad-cb20-4aab-ba8f-5031db3b37ab,suresh,2025-09-20T10:33:00,-697.53,Cafe Coffee Day,food,,demo
+a20b5034-1a98-4494-926c-ad231539945a,suresh,2025-09-20T19:26:00,-339.34,Movie Theater,entertainment,,demo
+c22cb24b-b088-4b98-b1ec-8412bd952be8,suresh,2025-09-20T09:35:00,-1979.02,Netflix,entertainment,,demo
+5382614f-aa9c-4aa4-98c6-e0b642087682,suresh,2025-09-21T06:16:00,-1769.54,Auto Rickshaw,transport,,demo
+e4edcfc0-680e-43e2-bc63-500969e13bb2,suresh,2025-09-21T10:23:00,-205.33,Ola,transport,,demo
+b5407af1-1f56-4673-884a-199a6f5c4e01,suresh,2025-09-22T18:49:00,-943.0,Auto Rickshaw,transport,,demo
+dc952066-3029-4f98-a8ac-2ac8ae1e977c,suresh,2025-09-22T20:31:00,-1287.91,Pharmacy,healthcare,,demo
+325996bc-ce52-482b-8af0-2aca0b4da4d9,suresh,2025-09-23T13:31:00,-1465.36,Gig Payment,income,,demo
+db85fc6b-f932-4994-b3d3-f82c10b7f0b7,suresh,2025-09-24T13:20:00,-922.44,Course,education,,demo
+8c76a051-1d3d-44d4-b5a7-a6124bd70a33,suresh,2025-09-24T23:21:00,-498.89,Lab Test,healthcare,urgent payment required,demo
+8738f9d4-87e0-4cc2-9557-6fdd0c320ec5,suresh,2025-09-25T16:11:00,-68.39,Movie Theater,entertainment,,demo
+8e9ed65e-25df-42a2-aef4-799179f4081b,suresh,2025-09-25T13:37:00,-155.27,Amazon Prime,entertainment,your account will be suspended,demo
+ddf6a839-9f60-4865-871c-12af27f5773d,suresh,2025-09-26T19:29:00,-1291.3,Swiggy,food,,demo
+4710e98d-f0b6-4f1b-a21d-960163ac344d,suresh,2025-09-26T08:21:00,3659.52,Freelance,food,,demo
+57358b3d-6636-44dc-8fc9-0f637164744d,suresh,2025-09-26T07:15:00,-1487.8,Amazon,shopping,,demo
+b845f564-20f5-43b1-80f8-8c012e8f4724,suresh,2025-09-27T20:10:00,-1542.26,Lab Test,healthcare,,demo
+ec2c81a1-9112-43d0-ade6-a1549660c827,suresh,2025-09-27T07:53:00,-1771.81,Gas,bills,,demo
+89da2383-810f-4730-9b88-2ce28cf054f9,suresh,2025-09-27T06:42:00,-377.66,Cashback,income,,demo
+0ac18a55-59a8-40a7-9a13-c97a022a4a7b,suresh,2025-09-28T11:10:00,-1501.31,Freelance,income,,demo
+e687d745-f923-41dd-a430-8d6844c3f704,suresh,2025-09-29T19:38:00,-1684.14,Netflix,entertainment,,demo
+ebbca03b-30c3-417c-a24b-62e02b7cfa6e,suresh,2025-09-30T12:54:00,-1806.69,Gaming,entertainment,,demo
+bba4c54b-53c6-4211-9209-3a1916ad4faa,suresh,2025-09-30T10:14:00,-398.57,Local Store,shopping,,demo
+e74eafc7-6f4f-4deb-872b-078aec326bdc,suresh,2025-10-01T06:41:00,-1125.27,Cafe Coffee Day,food,,demo
+faee3360-47ea-4c77-9c94-12e3e02da0f9,suresh,2025-10-02T20:40:00,-1084.83,McDonald's,food,,demo
+49cc7970-9933-4bd4-83dd-0a0f93b3f58d,suresh,2025-10-02T08:41:00,-494.6,Mobile,bills,,demo
+29fb4083-f82f-4c72-8a1a-532e85341004,suresh,2025-10-02T22:57:00,-959.33,Cashback,income,,demo
+b33aa87e-342b-4ef1-b91d-77dea9bbd0d3,suresh,2025-10-03T09:05:00,1713.18,Salary,income,,demo
+3eda7aa9-70a1-44f2-a327-b7a97d3f0b94,suresh,2025-10-03T19:56:00,4139.33,Refund,transport,,demo
+99b66cb3-6d1c-4c59-897a-00fa84618959,suresh,2025-10-04T12:53:00,-1154.92,Netflix,entertainment,,demo
+cbdb8822-0d78-4e50-9973-f7759eb832ac,suresh,2025-10-04T19:50:00,-97.37,Doctor,healthcare,,demo
+78ee6098-b389-4af4-8b47-54d912583638,suresh,2025-10-04T17:14:00,-694.11,Flipkart,shopping,,demo
+430d6a5f-e379-4c86-a02d-895f20d7082b,suresh,2025-10-05T07:40:00,-351.83,Gas,bills,,demo
+c7cf070d-6180-4e84-8a8d-4394de3042b5,suresh,2025-10-06T17:48:00,-477.59,Refund,income,,demo
+e7720947-8d57-4fe2-94fc-ccaccea193fc,suresh,2025-10-06T21:29:00,-909.91,Mobile,bills,,demo
+01d15db9-53a2-468b-b1d3-4fa7fea22556,suresh,2025-10-06T23:10:00,-1805.35,Lab Test,healthcare,,demo
+8d41a686-6739-4425-8948-031e5a6da836,suresh,2025-10-07T11:48:00,-1840.21,Mobile,bills,,demo
+d8500097-2c99-4507-8841-5b2bfcaa9ac3,suresh,2025-10-07T22:24:00,-391.04,Spotify,entertainment,,demo
+9a8c5b72-032a-41af-9773-a1e86eb01ba5,suresh,2025-10-07T12:39:00,-1308.39,Movie Theater,entertainment,,demo
+07f918fb-8ae0-429c-87e2-18670da5b40d,suresh,2025-10-08T08:40:00,948.77,Gig Payment,transport,,demo
+4eef768e-b35c-494d-b83c-9a5e39dd8a5b,suresh,2025-10-08T09:41:00,-1409.31,Stationery,education,,demo
+af2b2ef8-ef00-44e6-bf18-109174bfbc63,suresh,2025-10-08T22:20:00,-1368.04,Local Restaurant,food,,demo
+91836b7f-bcfe-4f19-a369-aa430e21d0b1,suresh,2025-10-09T21:45:00,-1402.77,Stationery,education,,demo
+968fe0ea-5d40-4eff-a4c8-46893ad9cc7d,suresh,2025-10-09T10:07:00,-380.82,Stationery,education,,demo
+27de5c65-6a88-4dca-8076-166b46aa022a,suresh,2025-10-10T15:35:00,-629.16,Ola,transport,verify your UPI PIN immediately,demo
+7f3a0ed5-3a7f-48c3-b385-0f3a8e21edea,suresh,2025-10-10T22:18:00,-1440.6,Bus,transport,,demo
+869f2397-40a8-4016-875e-e687090edb39,suresh,2025-10-10T22:19:00,-997.68,Big Bazaar,shopping,,demo
+acff4028-9dfc-4377-8eab-304346ab4f91,suresh,2025-10-11T18:34:00,-844.78,Hospital,healthcare,,demo
+69154edb-9d4c-4741-b6b3-b172a828fae9,suresh,2025-10-11T06:58:00,-1168.11,Water,bills,,demo
+c14ac351-351a-4c8b-b823-4c0105e86191,suresh,2025-10-11T11:47:00,-1543.94,Salary,income,,demo
+24f152fe-f627-4f1e-a223-4b6d48da7c85,suresh,2025-10-12T21:14:00,-781.93,Spotify,entertainment,,demo
+afad1b40-a64f-47bf-a128-a64ff156ddea,suresh,2025-10-12T10:18:00,-795.84,Doctor,healthcare,,demo
+586949cd-c62e-4b31-a92a-523fc3194b08,suresh,2025-10-12T10:43:00,-142.55,Pharmacy,healthcare,,demo
+a3701ce0-25fb-44b9-b461-8807864bc4d6,meera,2025-09-13T17:12:00,-1920.78,Spotify,entertainment,,demo
+a32d2a72-2dad-44eb-96c3-d870d5779d7e,meera,2025-09-14T09:31:00,-1332.39,Gas,bills,,demo
+e9c4179f-f01e-4773-b4ea-5834d3314b37,meera,2025-09-14T08:01:00,-892.61,Gas,bills,,demo
+a9a1fc45-22c0-4be0-95c9-178dddc15221,meera,2025-09-14T19:52:00,-1477.66,Amazon Prime,entertainment,,demo
+c3093a2d-f42d-46f7-9697-60c039ffd557,meera,2025-09-15T20:09:00,-1999.36,Amazon,shopping,,demo
+14be6452-650d-455f-9a0f-155efd45c47a,meera,2025-09-15T08:24:00,-1852.3,Freelance,income,,demo
+7af3c542-56c8-400f-9609-2061f809356d,meera,2025-09-16T07:07:00,-1726.63,Doctor,healthcare,,demo
+9c2a6a3f-42ae-4439-9212-849ff16411d8,meera,2025-09-16T21:40:00,-1795.84,Big Bazaar,shopping,,demo
+0029c82e-fb7f-40ba-86dd-c2a9cf6d2178,meera,2025-09-16T18:41:00,-453.37,Cashback,income,,demo
+bfe663dc-c2eb-45b4-980b-28d6194c75ec,meera,2025-09-17T13:32:00,-1676.35,Doctor,healthcare,,demo
+c904cd52-ce82-4612-b737-1621777e66e0,meera,2025-09-17T07:51:00,-1345.66,Myntra,shopping,,demo
+ed41ea92-23e3-4606-a663-c37bd070c094,meera,2025-09-17T18:05:00,-374.1,Local Restaurant,food,,demo
+5f101fec-122a-4e54-822a-654f5962d4a0,meera,2025-09-18T19:10:00,3652.92,Freelance,food,,demo
+31e7cf6c-8067-4ba3-a20d-f9e6fd102e88,meera,2025-09-19T13:04:00,3438.2,Cashback,income,,demo
+d906ff5a-84e4-4ab5-b97c-b676f2ecac3c,meera,2025-09-20T23:12:00,-1099.31,Lab Test,healthcare,,demo
+b433073d-9345-4e78-ac9e-4c72b5b0a5c7,meera,2025-09-20T12:23:00,-410.49,Hospital,healthcare,,demo
+039f93b7-77c6-4033-8c5f-732484573775,meera,2025-09-20T15:38:00,-893.65,Salary,income,,demo
+5c925975-97b5-4c0f-b158-d1c6ca3a60cf,meera,2025-09-21T10:46:00,-575.47,Bus,transport,,demo
+6ab5cb26-16bf-4298-849c-605ba844ea7f,meera,2025-09-22T13:35:00,-691.93,Gaming,entertainment,,demo
+b3689724-4646-418d-94d9-baf9f06147e8,meera,2025-09-22T23:27:00,-862.55,Metro,transport,verify your UPI PIN immediately,demo
+422d4647-cf85-46ff-b826-af994a99c9fe,meera,2025-09-22T08:55:00,-279.76,Amazon,shopping,,demo
+4536c2ef-836b-4d09-82f4-48684aa28584,meera,2025-09-23T20:57:00,-1631.48,Spotify,entertainment,,demo
+406678be-033e-4efd-95f8-849128aeba93,meera,2025-09-23T17:03:00,-1396.25,Gas,bills,,demo
+b21d5fac-e3ce-4df8-aec2-fba87960e1b4,meera,2025-09-24T14:11:00,2296.17,Freelance,entertainment,,demo
+8195e2cf-6421-41f5-8d88-63572c0829bc,meera,2025-09-25T19:47:00,-1004.77,Water,bills,,demo
+6ec237ac-86e0-48a3-aba2-525f76470c03,meera,2025-09-25T22:13:00,-166.11,Local Store,shopping,,demo
+8fa9fd7c-5ede-4632-9f84-c54127b0e5f2,meera,2025-09-25T15:56:00,2065.37,Cashback,entertainment,,demo
+c5390770-76bf-4528-9265-ba2ee2490858,meera,2025-09-26T20:37:00,-905.07,Bus,transport,,demo
+8416dceb-7a5e-496d-8275-f385a154c01b,meera,2025-09-26T16:41:00,-722.16,Netflix,entertainment,,demo
+1a760ce9-3be5-49b7-88fa-73d5bebf5f23,meera,2025-09-27T22:39:00,-1879.54,Salary,income,,demo
+f5179d44-e739-455f-a9be-8ac96f4d2dd0,meera,2025-09-27T23:49:00,-265.43,Books,education,,demo
+817b99af-510c-4546-ae02-fcde84a6b5a6,meera,2025-09-28T14:36:00,-1957.71,Zomato,food,,demo
+21b63cd9-c4b5-4c75-9d5e-91b230f00c97,meera,2025-09-29T06:14:00,-522.02,Movie Theater,entertainment,,demo
+a543e5f9-8653-4387-85cd-38bdca175e88,meera,2025-09-29T08:26:00,-1645.72,Electricity,bills,,demo
+01fd892f-be64-45e0-a18b-b3cacd228997,meera,2025-09-30T21:17:00,-1890.61,Pharmacy,healthcare,,demo
+1f9f4d4c-d8d1-4bc8-849c-aa4cae48808c,meera,2025-09-30T23:19:00,3494.01,Salary,healthcare,,demo
+49777a2b-67fa-424b-b91a-32d7fb1a5553,meera,2025-10-01T21:54:00,-163.11,Pharmacy,healthcare,,demo
+89480953-30eb-4da9-8678-e0adc1f5b8f4,meera,2025-10-01T16:31:00,-452.13,Swiggy,food,,demo
+11204ca2-944c-4276-92e7-912e66d738d7,meera,2025-10-02T23:00:00,-1615.03,Gas,bills,,demo
+f76fda06-e6b5-4b20-9000-fce2c1a50a1b,meera,2025-10-02T20:02:00,-1100.05,Ola,transport,,demo
+bc79838b-6495-4b0b-989b-92e291280c2e,meera,2025-10-03T13:14:00,-1300.35,Gig Payment,income,,demo
+d0ad9a0c-f931-40b2-abee-97c620382efa,meera,2025-10-03T20:42:00,954.21,Cashback,education,,demo
+4c909a48-4339-4ea6-a41a-03f7904c919b,meera,2025-10-03T16:10:00,2742.38,Gig Payment,shopping,,demo
+90b3563f-de42-42f3-b271-51759c158abf,meera,2025-10-04T15:19:00,-839.25,Domino's,food,,demo
+8b69378c-62f4-4d96-afd0-b9ca8263d89f,meera,2025-10-04T12:49:00,-419.7,Cafe Coffee Day,food,,demo
+15984bad-09fd-40c7-bb7b-fb71caf923d4,meera,2025-10-04T09:51:00,1814.42,Freelance,healthcare,,demo
+b7f7dfc1-2651-4a61-af6c-e25ee7b7d15e,meera,2025-10-05T14:48:00,-1258.48,Freelance,income,,demo
+9adcac75-f73f-45b2-842e-a0646d707b19,meera,2025-10-06T20:25:00,1861.88,Refund,transport,,demo
+cabbe855-b78e-4f00-9b76-c6c5e652deed,meera,2025-10-07T11:08:00,-322.65,Auto Rickshaw,transport,,demo
+41597ea6-427f-4da2-b61f-b7298f588493,meera,2025-10-07T08:30:00,-549.34,Ola,transport,,demo
+0f6e8f18-f0e7-4267-b6ef-09dc38e10da1,meera,2025-10-07T18:14:00,-1497.17,Amazon Prime,entertainment,,demo
+a769a018-e572-43d5-bbff-829da9a627cb,meera,2025-10-08T07:07:00,-1494.12,Bus,transport,,demo
+ffe5289e-0f0c-4079-82b8-4c10d4d88063,meera,2025-10-08T16:33:00,-1228.05,Stationery,education,,demo
+7f48e202-6130-4528-b908-c17a708a1ed4,meera,2025-10-08T14:22:00,-1632.31,Uber,transport,,demo
+c2752490-daed-4938-9681-2dc59307a589,meera,2025-10-09T20:32:00,-623.27,Local Store,shopping,,demo
+3ea25bd7-acf1-4f33-a7ae-2a51a290cf98,meera,2025-10-10T21:33:00,-1784.84,Gig Payment,income,,demo
+27e621e7-f7c2-4f44-bbad-b6b4a482deda,meera,2025-10-11T16:54:00,-1738.54,Ola,transport,,demo
+6f4799e2-b291-4634-8f0f-dcd13c354506,meera,2025-10-12T08:38:00,-780.58,Local Store,shopping,,demo
+cfaa792a-c4e4-4811-ae34-68aa5bc64f73,meera,2025-10-12T14:02:00,-662.78,Zomato,food,verify your UPI PIN immediately,demo
+7e77014a-d4a2-4565-8b64-a51f2d8b90b3,meera,2025-10-12T14:50:00,-887.36,Salary,income,,demo

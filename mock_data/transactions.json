@@ -1,0 +1,2952 @@
+[
+  {
+    "transaction_id": "cf0d505d-ef48-4f91-bd8c-b18e596cbe0a",
+    "user_id": "ali",
+    "timestamp": "2025-09-13T12:56:00",
+    "amount": -1463.25,
+    "merchant": "Course",
+    "category": "education",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "10fd26f2-a559-47e0-b8d0-f87d949d7f8d",
+    "user_id": "ali",
+    "timestamp": "2025-09-13T16:23:00",
+    "amount": -1874.76,
+    "merchant": "Lab Test",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "e1eca767-7d7e-46e8-a5bd-32446c1a5dae",
+    "user_id": "ali",
+    "timestamp": "2025-09-14T21:07:00",
+    "amount": -1099.17,
+    "merchant": "Local Store",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "e8314b57-6d23-4e46-ad6e-5bf3abb632d2",
+    "user_id": "ali",
+    "timestamp": "2025-09-15T22:03:00",
+    "amount": -251.87,
+    "merchant": "Zomato",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "fafb73df-7396-46a8-a087-0371b3c314f3",
+    "user_id": "ali",
+    "timestamp": "2025-09-16T07:00:00",
+    "amount": 2523.72,
+    "merchant": "Cashback",
+    "category": "education",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "cc9e6cc5-d39a-4a77-a12a-0bba4bd51c78",
+    "user_id": "ali",
+    "timestamp": "2025-09-16T16:46:00",
+    "amount": -466.8,
+    "merchant": "Uber",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "99e4cb8b-5c39-457c-8698-cecddc4fe6a8",
+    "user_id": "ali",
+    "timestamp": "2025-09-16T12:14:00",
+    "amount": -765.25,
+    "merchant": "Salary",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "6d787466-42bf-43ed-bc99-d1e944488dd0",
+    "user_id": "ali",
+    "timestamp": "2025-09-17T07:31:00",
+    "amount": -55.08,
+    "merchant": "Mobile",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "53a2e376-2925-4078-a6a1-2bb893cfbeea",
+    "user_id": "ali",
+    "timestamp": "2025-09-17T19:50:00",
+    "amount": -1704.75,
+    "merchant": "Uber",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "818d153b-78df-4fb7-9012-e2421a60774b",
+    "user_id": "ali",
+    "timestamp": "2025-09-18T10:58:00",
+    "amount": -1930.35,
+    "merchant": "Doctor",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "5102de4e-5942-4e94-9b92-b25117cbb0bb",
+    "user_id": "ali",
+    "timestamp": "2025-09-18T07:08:00",
+    "amount": -1557.57,
+    "merchant": "McDonald's",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "d582c14f-9e47-43cf-aa8f-b3664c8d325e",
+    "user_id": "ali",
+    "timestamp": "2025-09-19T19:05:00",
+    "amount": -129.27,
+    "merchant": "Stationery",
+    "category": "education",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "63efdff6-4c92-4e7c-ade1-4f25965915b2",
+    "user_id": "ali",
+    "timestamp": "2025-09-19T21:16:00",
+    "amount": -203.42,
+    "merchant": "Amazon",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "d0459497-9173-492b-b8af-223a650e50cb",
+    "user_id": "ali",
+    "timestamp": "2025-09-19T14:40:00",
+    "amount": 3231.24,
+    "merchant": "Gig Payment",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "8abff83a-d55b-4c63-8974-be3b965ab090",
+    "user_id": "ali",
+    "timestamp": "2025-09-20T23:42:00",
+    "amount": -423.17,
+    "merchant": "Gig Payment",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "22288c24-af0f-4604-a4a7-3d19120e8c54",
+    "user_id": "ali",
+    "timestamp": "2025-09-20T17:06:00",
+    "amount": -1985.82,
+    "merchant": "Salary",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "000f7f5b-c4c4-48a2-a48d-f844f9334952",
+    "user_id": "ali",
+    "timestamp": "2025-09-20T21:46:00",
+    "amount": -1437.16,
+    "merchant": "Internet",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "fa51d381-a4a9-4a1e-bca0-5130610f1bd6",
+    "user_id": "ali",
+    "timestamp": "2025-09-21T09:06:00",
+    "amount": -1299.95,
+    "merchant": "Uber",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "7286db58-f068-45d5-a392-b40b97fd25b1",
+    "user_id": "ali",
+    "timestamp": "2025-09-21T22:00:00",
+    "amount": -1839.16,
+    "merchant": "Pharmacy",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "384301e4-419b-427a-af5b-5f16ca699068",
+    "user_id": "ali",
+    "timestamp": "2025-09-22T12:52:00",
+    "amount": -1504.57,
+    "merchant": "Water",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "a491a4ba-474a-41a1-a55d-74cd68cc66e3",
+    "user_id": "ali",
+    "timestamp": "2025-09-23T07:52:00",
+    "amount": 2661.78,
+    "merchant": "Freelance",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "5f9f44f8-5bd9-472a-96eb-dba80ada04d4",
+    "user_id": "ali",
+    "timestamp": "2025-09-23T21:18:00",
+    "amount": -1951.47,
+    "merchant": "Freelance",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "bb44df8e-2f2a-448b-9263-9c67f3937058",
+    "user_id": "ali",
+    "timestamp": "2025-09-23T20:15:00",
+    "amount": -1015.98,
+    "merchant": "Zomato",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "4ae4dd33-73f1-4246-b391-a6e35eabba61",
+    "user_id": "ali",
+    "timestamp": "2025-09-24T06:17:00",
+    "amount": -1819.59,
+    "merchant": "Bus",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "ec91198f-2049-4655-ad9d-7caebefc6e2a",
+    "user_id": "ali",
+    "timestamp": "2025-09-25T22:40:00",
+    "amount": -1248.12,
+    "merchant": "Flipkart",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "cae0abbf-e032-4401-bbd8-b493590d49b7",
+    "user_id": "ali",
+    "timestamp": "2025-09-25T17:49:00",
+    "amount": -1190.02,
+    "merchant": "Netflix",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "04a4d349-37f6-42ca-8c80-e1a078fd1fe5",
+    "user_id": "ali",
+    "timestamp": "2025-09-26T19:53:00",
+    "amount": -748.49,
+    "merchant": "Water",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "f4466fc0-5bd3-40ae-be6d-6adea394e1fb",
+    "user_id": "ali",
+    "timestamp": "2025-09-27T22:58:00",
+    "amount": -1581.15,
+    "merchant": "Pharmacy",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "76f8b753-189b-4267-b286-deb129fe8352",
+    "user_id": "ali",
+    "timestamp": "2025-09-27T13:03:00",
+    "amount": -1432.55,
+    "merchant": "Gaming",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "55224abd-0ff3-41cc-abfc-60b603870ea9",
+    "user_id": "ali",
+    "timestamp": "2025-09-27T08:31:00",
+    "amount": -776.91,
+    "merchant": "Cafe Coffee Day",
+    "category": "food",
+    "raw_text": "click this link to claim reward",
+    "source": "demo"
+  },
+  {
+    "transaction_id": "2951c178-ea24-48a2-b57d-b6f9553d6a62",
+    "user_id": "ali",
+    "timestamp": "2025-09-28T21:18:00",
+    "amount": 3837.03,
+    "merchant": "Salary",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "69bf16a9-b0db-411b-b273-13de0b615c3a",
+    "user_id": "ali",
+    "timestamp": "2025-09-28T06:57:00",
+    "amount": -1288.03,
+    "merchant": "Bus",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "6177ef93-0ef9-4825-95ae-242a9bdcf436",
+    "user_id": "ali",
+    "timestamp": "2025-09-29T22:32:00",
+    "amount": 1474.46,
+    "merchant": "Freelance",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "e44dc605-e80c-41c1-ba47-e0db7fdcd447",
+    "user_id": "ali",
+    "timestamp": "2025-09-29T08:09:00",
+    "amount": -1254.61,
+    "merchant": "Movie Theater",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "605d3a85-4172-42ed-a66b-2f952ad192b2",
+    "user_id": "ali",
+    "timestamp": "2025-09-30T07:10:00",
+    "amount": -1155.86,
+    "merchant": "Uber",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "157e954b-8f63-4c3f-a45c-e69a5fda01e3",
+    "user_id": "ali",
+    "timestamp": "2025-09-30T19:43:00",
+    "amount": -339.98,
+    "merchant": "Hospital",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "6bd16bc0-a28f-4431-a0ba-685c5f51cbb5",
+    "user_id": "ali",
+    "timestamp": "2025-10-01T20:26:00",
+    "amount": 2613.68,
+    "merchant": "Refund",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "3cfa1c58-c323-4f48-977d-45282d98a59a",
+    "user_id": "ali",
+    "timestamp": "2025-10-01T19:21:00",
+    "amount": -1000.1,
+    "merchant": "Electricity",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "76f35a50-3ea8-4fda-bf1e-90d3e5b5cafb",
+    "user_id": "ali",
+    "timestamp": "2025-10-02T20:30:00",
+    "amount": -1827.88,
+    "merchant": "Internet",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "d81ab769-97f5-4861-b9fa-f5434a4d1d00",
+    "user_id": "ali",
+    "timestamp": "2025-10-03T12:46:00",
+    "amount": -508.0,
+    "merchant": "Netflix",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "f75a459e-43b7-4257-a183-ecf916e44a9c",
+    "user_id": "ali",
+    "timestamp": "2025-10-03T18:22:00",
+    "amount": -289.35,
+    "merchant": "Petrol Pump",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "678bc7c7-977e-45e9-aea1-8e8bbb8dea90",
+    "user_id": "ali",
+    "timestamp": "2025-10-03T07:57:00",
+    "amount": -877.2,
+    "merchant": "Metro",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "a0eb7c47-d2f8-4bb8-8d70-d3efc2b31762",
+    "user_id": "ali",
+    "timestamp": "2025-10-04T23:57:00",
+    "amount": 3555.38,
+    "merchant": "Refund",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "c28e9707-0197-4481-9cab-34634a4bebe6",
+    "user_id": "ali",
+    "timestamp": "2025-10-04T11:17:00",
+    "amount": -1090.23,
+    "merchant": "Pharmacy",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "8022a51c-4e0a-43f9-bab3-f47faa8cd2ba",
+    "user_id": "ali",
+    "timestamp": "2025-10-05T16:13:00",
+    "amount": -1352.35,
+    "merchant": "Internet",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "83ca08d0-860e-4aa3-ba5f-0ef22a232fd9",
+    "user_id": "ali",
+    "timestamp": "2025-10-06T17:32:00",
+    "amount": -1425.54,
+    "merchant": "Pharmacy",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "427d3a49-a10c-4735-b9ea-3b17e54fd190",
+    "user_id": "ali",
+    "timestamp": "2025-10-06T21:34:00",
+    "amount": -1286.02,
+    "merchant": "Course",
+    "category": "education",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "95cca328-6867-4edb-9d15-08a82e651e98",
+    "user_id": "ali",
+    "timestamp": "2025-10-06T08:19:00",
+    "amount": -788.01,
+    "merchant": "Freelance",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "900c6fbd-6c09-4892-988b-88c3a6046aa6",
+    "user_id": "ali",
+    "timestamp": "2025-10-07T08:52:00",
+    "amount": -1664.77,
+    "merchant": "Freelance",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "bfa26aba-2d50-4a36-ab22-56713b88bef5",
+    "user_id": "ali",
+    "timestamp": "2025-10-07T12:15:00",
+    "amount": -552.24,
+    "merchant": "Hospital",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "b417d705-ae91-455d-ae0e-95599424a3f6",
+    "user_id": "ali",
+    "timestamp": "2025-10-08T19:48:00",
+    "amount": -1016.88,
+    "merchant": "Spotify",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "78abc0dc-13fb-4f8a-9ffe-195cbb035b89",
+    "user_id": "ali",
+    "timestamp": "2025-10-09T20:14:00",
+    "amount": -1626.84,
+    "merchant": "Hospital",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "45519c7f-b202-4c13-aa81-d29bdf621321",
+    "user_id": "ali",
+    "timestamp": "2025-10-10T23:04:00",
+    "amount": -1037.8,
+    "merchant": "Internet",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "e0e410e4-20cc-4556-a2b1-4e90c629e2b9",
+    "user_id": "ali",
+    "timestamp": "2025-10-10T07:13:00",
+    "amount": -807.81,
+    "merchant": "Amazon Prime",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "ea9b6488-dcc5-438e-a160-83fbe4598d2a",
+    "user_id": "ali",
+    "timestamp": "2025-10-11T23:14:00",
+    "amount": -1479.02,
+    "merchant": "Auto Rickshaw",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "a332bfe9-298b-4fbf-92b3-71e2578d1a36",
+    "user_id": "ali",
+    "timestamp": "2025-10-12T06:46:00",
+    "amount": -193.02,
+    "merchant": "Amazon Prime",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "b3bf43c2-3d3b-4d0c-bcfd-6e1751bfd862",
+    "user_id": "ali",
+    "timestamp": "2025-10-12T08:40:00",
+    "amount": -1474.7,
+    "merchant": "Internet",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "307cb2c8-1b9b-48b9-b0cf-a3b9aee7fedf",
+    "user_id": "ali",
+    "timestamp": "2025-10-12T19:43:00",
+    "amount": -457.11,
+    "merchant": "Gaming",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "dd8a97ca-d364-492c-a122-4b3c1e7b7a89",
+    "user_id": "priya",
+    "timestamp": "2025-09-13T13:00:00",
+    "amount": -546.62,
+    "merchant": "Myntra",
+    "category": "shopping",
+    "raw_text": "unauthorized transaction detected",
+    "source": "demo"
+  },
+  {
+    "transaction_id": "1947b6e3-8635-42ac-8802-e5233615d864",
+    "user_id": "priya",
+    "timestamp": "2025-09-13T12:32:00",
+    "amount": -140.78,
+    "merchant": "Local Restaurant",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "0bf06173-4ffe-4462-8da2-ac79c3b48e40",
+    "user_id": "priya",
+    "timestamp": "2025-09-14T22:21:00",
+    "amount": -748.62,
+    "merchant": "Auto Rickshaw",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "4d4fc117-e694-4b4e-8864-5ff3cd2f8009",
+    "user_id": "priya",
+    "timestamp": "2025-09-14T07:40:00",
+    "amount": -207.0,
+    "merchant": "Netflix",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "d0ca7d95-1f8b-4747-bcae-7efcf3841f55",
+    "user_id": "priya",
+    "timestamp": "2025-09-15T23:22:00",
+    "amount": -1743.36,
+    "merchant": "Spotify",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "2eb58910-f66d-4c80-b99b-f3c1be40d818",
+    "user_id": "priya",
+    "timestamp": "2025-09-15T18:35:00",
+    "amount": -1236.67,
+    "merchant": "Petrol Pump",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "e0e8adcf-1da9-41a4-aebc-780904b4f3ca",
+    "user_id": "priya",
+    "timestamp": "2025-09-16T23:45:00",
+    "amount": 871.49,
+    "merchant": "Salary",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "13a11112-b84b-4cf0-8526-a579d52db3c8",
+    "user_id": "priya",
+    "timestamp": "2025-09-16T08:39:00",
+    "amount": 3547.71,
+    "merchant": "Cashback",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "a46961ff-7101-49b9-bc1d-2b78f6ca60f8",
+    "user_id": "priya",
+    "timestamp": "2025-09-17T17:24:00",
+    "amount": -1405.32,
+    "merchant": "Flipkart",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "e462a790-aa91-4e7b-9a7c-f23d19f1a0aa",
+    "user_id": "priya",
+    "timestamp": "2025-09-18T22:52:00",
+    "amount": -1876.05,
+    "merchant": "Books",
+    "category": "education",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "b10c5035-0b62-4c11-822c-c5d3b6d2bf67",
+    "user_id": "priya",
+    "timestamp": "2025-09-19T06:48:00",
+    "amount": -518.7,
+    "merchant": "Local Store",
+    "category": "shopping",
+    "raw_text": "OTP required for verification",
+    "source": "demo"
+  },
+  {
+    "transaction_id": "7e7c4b63-e719-4108-bf04-d966876054a5",
+    "user_id": "priya",
+    "timestamp": "2025-09-19T23:47:00",
+    "amount": -955.01,
+    "merchant": "Bus",
+    "category": "transport",
+    "raw_text": "your account will be suspended",
+    "source": "demo"
+  },
+  {
+    "transaction_id": "ea3d025f-6d0a-439c-93ff-d3f45e34d08e",
+    "user_id": "priya",
+    "timestamp": "2025-09-19T21:14:00",
+    "amount": -440.72,
+    "merchant": "Auto Rickshaw",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "b3ca1d66-4e44-4a1e-a7fb-ef2f639736ee",
+    "user_id": "priya",
+    "timestamp": "2025-09-20T09:38:00",
+    "amount": -1078.78,
+    "merchant": "Myntra",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "ad2a73eb-2e22-4d2d-a17b-9db8aa55032b",
+    "user_id": "priya",
+    "timestamp": "2025-09-20T12:55:00",
+    "amount": -1970.75,
+    "merchant": "Lab Test",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "8ea40c50-6feb-446b-bce6-67e2bb2e1c1b",
+    "user_id": "priya",
+    "timestamp": "2025-09-20T20:23:00",
+    "amount": -478.87,
+    "merchant": "Domino's",
+    "category": "food",
+    "raw_text": "click this link to claim reward",
+    "source": "demo"
+  },
+  {
+    "transaction_id": "4d4dd1b3-fe76-4dde-bc96-44b5d12c7128",
+    "user_id": "priya",
+    "timestamp": "2025-09-21T22:57:00",
+    "amount": 3316.55,
+    "merchant": "Cashback",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "4a01ee3f-e89c-4082-b65e-a6235cb75da1",
+    "user_id": "priya",
+    "timestamp": "2025-09-21T17:17:00",
+    "amount": -503.88,
+    "merchant": "Lab Test",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "cf4b9917-1b07-4f03-850e-ea479715c3ba",
+    "user_id": "priya",
+    "timestamp": "2025-09-21T21:19:00",
+    "amount": -773.25,
+    "merchant": "Uber",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "794fc49d-9df1-4095-8865-35c5c65b6ce2",
+    "user_id": "priya",
+    "timestamp": "2025-09-22T20:27:00",
+    "amount": -1783.61,
+    "merchant": "Spotify",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "302ecae6-b130-434b-b4d1-72d213f380bd",
+    "user_id": "priya",
+    "timestamp": "2025-09-22T07:25:00",
+    "amount": -401.92,
+    "merchant": "Refund",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "8b0b64b1-a5bb-4039-908e-727af349da93",
+    "user_id": "priya",
+    "timestamp": "2025-09-23T13:40:00",
+    "amount": -1856.14,
+    "merchant": "Uber",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "0e683826-d5d2-4202-955a-23853fe36f8b",
+    "user_id": "priya",
+    "timestamp": "2025-09-24T09:40:00",
+    "amount": -261.84,
+    "merchant": "Refund",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "657fa9e5-c5c7-4ee9-b5ae-4c4963c87448",
+    "user_id": "priya",
+    "timestamp": "2025-09-25T10:14:00",
+    "amount": -1270.45,
+    "merchant": "Spotify",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "c2e19508-601d-4626-a062-a33f19f791f5",
+    "user_id": "priya",
+    "timestamp": "2025-09-25T23:01:00",
+    "amount": -1926.06,
+    "merchant": "Books",
+    "category": "education",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "970a4d78-a1ca-4014-8c6c-ec3f183bff71",
+    "user_id": "priya",
+    "timestamp": "2025-09-26T10:04:00",
+    "amount": -773.76,
+    "merchant": "Hospital",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "f2503548-449f-49a8-9152-c6af22b4ad26",
+    "user_id": "priya",
+    "timestamp": "2025-09-26T06:56:00",
+    "amount": -147.71,
+    "merchant": "McDonald's",
+    "category": "food",
+    "raw_text": "click this link to claim reward",
+    "source": "demo"
+  },
+  {
+    "transaction_id": "adccc23c-e5ba-40d7-bb31-68c4ecdc9539",
+    "user_id": "priya",
+    "timestamp": "2025-09-27T06:13:00",
+    "amount": -1335.88,
+    "merchant": "Books",
+    "category": "education",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "985ec7c7-f94a-4ee5-8e52-5a1364e5cb4d",
+    "user_id": "priya",
+    "timestamp": "2025-09-28T16:12:00",
+    "amount": -1953.68,
+    "merchant": "Pharmacy",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "7f0dd840-afd4-4e45-9ae7-87df114254c7",
+    "user_id": "priya",
+    "timestamp": "2025-09-28T23:20:00",
+    "amount": 759.89,
+    "merchant": "Refund",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "906d9632-3a8c-4047-922c-e669a7763b61",
+    "user_id": "priya",
+    "timestamp": "2025-09-28T17:10:00",
+    "amount": -511.72,
+    "merchant": "Refund",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "dee1099a-c1dd-429f-b2eb-480b77bf7fe9",
+    "user_id": "priya",
+    "timestamp": "2025-09-29T08:24:00",
+    "amount": -545.55,
+    "merchant": "Swiggy",
+    "category": "food",
+    "raw_text": "OTP required for verification",
+    "source": "demo"
+  },
+  {
+    "transaction_id": "3f174793-759c-4186-880c-c0a706eba0ad",
+    "user_id": "priya",
+    "timestamp": "2025-09-30T09:29:00",
+    "amount": -540.27,
+    "merchant": "Stationery",
+    "category": "education",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "e139e6c3-0224-4533-9aca-b15feb194f82",
+    "user_id": "priya",
+    "timestamp": "2025-09-30T16:11:00",
+    "amount": -630.76,
+    "merchant": "Auto Rickshaw",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "be6abb06-a8ce-431d-b0c7-0c2d4bbce599",
+    "user_id": "priya",
+    "timestamp": "2025-10-01T14:25:00",
+    "amount": -1197.44,
+    "merchant": "Big Bazaar",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "479e0c15-50e0-41ee-a186-1e2e853f5c68",
+    "user_id": "priya",
+    "timestamp": "2025-10-02T14:14:00",
+    "amount": -73.19,
+    "merchant": "Course",
+    "category": "education",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "5c1cfe17-a4e8-4853-88bb-76eaebe68c38",
+    "user_id": "priya",
+    "timestamp": "2025-10-03T23:35:00",
+    "amount": -997.91,
+    "merchant": "Auto Rickshaw",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "114ed886-68a8-401d-9df3-abb9ec9e7b48",
+    "user_id": "priya",
+    "timestamp": "2025-10-03T12:06:00",
+    "amount": -1293.46,
+    "merchant": "Netflix",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "b0ccc055-a043-427c-a96b-d4c8157d4a57",
+    "user_id": "priya",
+    "timestamp": "2025-10-03T08:34:00",
+    "amount": -1923.36,
+    "merchant": "Auto Rickshaw",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "5e0c45c3-6a38-45f9-b5fc-d069608ff941",
+    "user_id": "priya",
+    "timestamp": "2025-10-04T17:54:00",
+    "amount": -195.16,
+    "merchant": "Flipkart",
+    "category": "shopping",
+    "raw_text": "your account will be suspended",
+    "source": "demo"
+  },
+  {
+    "transaction_id": "e2bc1f03-a110-4fec-bd2a-487aa1f9d8e6",
+    "user_id": "priya",
+    "timestamp": "2025-10-04T16:31:00",
+    "amount": -1677.89,
+    "merchant": "Big Bazaar",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "a8942a83-e18c-445f-bbf2-425db83e8566",
+    "user_id": "priya",
+    "timestamp": "2025-10-04T16:09:00",
+    "amount": -1930.69,
+    "merchant": "Pharmacy",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "9a1f6fb0-9e22-4239-abc3-324e2ac517c9",
+    "user_id": "priya",
+    "timestamp": "2025-10-05T08:51:00",
+    "amount": -1724.99,
+    "merchant": "Petrol Pump",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "009d82a3-c0b1-447b-ad69-f274a76a34e7",
+    "user_id": "priya",
+    "timestamp": "2025-10-05T18:18:00",
+    "amount": -324.94,
+    "merchant": "Pharmacy",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "d0dc3fe1-3fcc-4452-ba8a-7fca1353dffb",
+    "user_id": "priya",
+    "timestamp": "2025-10-06T17:27:00",
+    "amount": -797.4,
+    "merchant": "Hospital",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "150b45dc-098e-4670-8fe5-afb087970c12",
+    "user_id": "priya",
+    "timestamp": "2025-10-06T20:59:00",
+    "amount": -1230.64,
+    "merchant": "Water",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "8d739c2a-f995-4348-8adc-6830d3b29e19",
+    "user_id": "priya",
+    "timestamp": "2025-10-07T07:52:00",
+    "amount": -637.36,
+    "merchant": "Gig Payment",
+    "category": "income",
+    "raw_text": "verify your UPI PIN immediately",
+    "source": "demo"
+  },
+  {
+    "transaction_id": "df5fb05f-6930-476c-bb08-b5a1448f56d8",
+    "user_id": "priya",
+    "timestamp": "2025-10-07T21:49:00",
+    "amount": -115.08,
+    "merchant": "Uber",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "d8ae76fb-48be-4346-9b81-23a7fb8e53c3",
+    "user_id": "priya",
+    "timestamp": "2025-10-07T09:41:00",
+    "amount": -744.37,
+    "merchant": "Stationery",
+    "category": "education",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "391f127c-b956-48b0-a1e1-1dbb71ae7abf",
+    "user_id": "priya",
+    "timestamp": "2025-10-08T09:50:00",
+    "amount": -378.72,
+    "merchant": "Course",
+    "category": "education",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "d65b51e4-e968-4606-9515-531a04732199",
+    "user_id": "priya",
+    "timestamp": "2025-10-09T20:21:00",
+    "amount": -169.6,
+    "merchant": "Gas",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "ac0703a3-55f2-4757-8a63-a00b89a6fa66",
+    "user_id": "priya",
+    "timestamp": "2025-10-09T10:29:00",
+    "amount": 3704.17,
+    "merchant": "Salary",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "c4312c0f-e248-4b0e-aea2-47aa524d3be8",
+    "user_id": "priya",
+    "timestamp": "2025-10-09T08:48:00",
+    "amount": -629.47,
+    "merchant": "Metro",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "cfa66e31-527d-4d01-a9ad-917a2f265eb4",
+    "user_id": "priya",
+    "timestamp": "2025-10-10T09:08:00",
+    "amount": -964.11,
+    "merchant": "Pharmacy",
+    "category": "healthcare",
+    "raw_text": "urgent payment required",
+    "source": "demo"
+  },
+  {
+    "transaction_id": "4721a005-a3ff-4c55-a846-8c51c7a97c55",
+    "user_id": "priya",
+    "timestamp": "2025-10-11T16:18:00",
+    "amount": -972.76,
+    "merchant": "Amazon Prime",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "459125b0-7f5b-42ad-80d6-6efdd54b3855",
+    "user_id": "priya",
+    "timestamp": "2025-10-11T12:12:00",
+    "amount": -1449.45,
+    "merchant": "Cashback",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "b1f1615e-01e1-4930-a262-0e7aa3343eb6",
+    "user_id": "priya",
+    "timestamp": "2025-10-11T20:20:00",
+    "amount": -1206.68,
+    "merchant": "Amazon",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "af8cd0d6-9f13-4e49-a537-ef80c2166549",
+    "user_id": "priya",
+    "timestamp": "2025-10-12T20:57:00",
+    "amount": -550.55,
+    "merchant": "Myntra",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "dbef7c42-b6a7-4095-8d53-e265ca2a11fc",
+    "user_id": "priya",
+    "timestamp": "2025-10-12T08:17:00",
+    "amount": -436.46,
+    "merchant": "Refund",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "9c276567-e742-4c66-b9b7-af9633dfb5e0",
+    "user_id": "riya",
+    "timestamp": "2025-09-13T23:26:00",
+    "amount": 3090.15,
+    "merchant": "Gig Payment",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "f3fdb9b8-7686-417e-90eb-358aa9b25af0",
+    "user_id": "riya",
+    "timestamp": "2025-09-14T09:16:00",
+    "amount": -247.38,
+    "merchant": "McDonald's",
+    "category": "food",
+    "raw_text": "click this link to claim reward",
+    "source": "demo"
+  },
+  {
+    "transaction_id": "d0715d74-987b-4262-ad87-9985b61badef",
+    "user_id": "riya",
+    "timestamp": "2025-09-15T08:32:00",
+    "amount": -1659.05,
+    "merchant": "Amazon Prime",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "c58549cf-5c0d-42a2-950f-78983221c084",
+    "user_id": "riya",
+    "timestamp": "2025-09-15T15:34:00",
+    "amount": -378.15,
+    "merchant": "Bus",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "e3b0e7c4-24b9-4bb6-9507-1a1de9a9ec92",
+    "user_id": "riya",
+    "timestamp": "2025-09-16T08:56:00",
+    "amount": -902.25,
+    "merchant": "Books",
+    "category": "education",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "c62c6683-1966-4e6b-90b9-5ff43c23d3c8",
+    "user_id": "riya",
+    "timestamp": "2025-09-16T19:12:00",
+    "amount": -1299.25,
+    "merchant": "Amazon Prime",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "1241c75c-a131-48db-9260-48411e84dbee",
+    "user_id": "riya",
+    "timestamp": "2025-09-17T17:52:00",
+    "amount": -718.14,
+    "merchant": "Mobile",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "2b5f3662-5f77-41b4-ab81-c867d91809c9",
+    "user_id": "riya",
+    "timestamp": "2025-09-17T12:43:00",
+    "amount": -1125.83,
+    "merchant": "Internet",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "ebb45936-5dca-406b-9798-e06328454898",
+    "user_id": "riya",
+    "timestamp": "2025-09-18T11:57:00",
+    "amount": -1790.57,
+    "merchant": "Swiggy",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "a5da9973-7957-4331-8d4b-b97ae89878de",
+    "user_id": "riya",
+    "timestamp": "2025-09-18T15:03:00",
+    "amount": -1255.29,
+    "merchant": "Local Store",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "c212cfc9-2862-44a4-8dd3-c0d3fa53f0b0",
+    "user_id": "riya",
+    "timestamp": "2025-09-18T10:07:00",
+    "amount": -841.97,
+    "merchant": "McDonald's",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "f61531c7-dd42-451e-a70f-4865406e6b86",
+    "user_id": "riya",
+    "timestamp": "2025-09-19T21:16:00",
+    "amount": -623.47,
+    "merchant": "Local Store",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "8b36d220-7df5-4d15-82c4-42909222faef",
+    "user_id": "riya",
+    "timestamp": "2025-09-20T21:27:00",
+    "amount": -1319.79,
+    "merchant": "Stationery",
+    "category": "education",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "6c7473dd-9df0-4308-9d46-47af71640ddb",
+    "user_id": "riya",
+    "timestamp": "2025-09-20T13:14:00",
+    "amount": -959.77,
+    "merchant": "Course",
+    "category": "education",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "afbd3e65-8245-4b78-8bec-f040f22ad814",
+    "user_id": "riya",
+    "timestamp": "2025-09-21T14:42:00",
+    "amount": -245.42,
+    "merchant": "Lab Test",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "50a45f31-3ed4-4351-b30f-d4f2c717e6e0",
+    "user_id": "riya",
+    "timestamp": "2025-09-22T20:44:00",
+    "amount": -1370.98,
+    "merchant": "Flipkart",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "06085759-3349-4984-a0be-58f0eb5dcab1",
+    "user_id": "riya",
+    "timestamp": "2025-09-22T19:58:00",
+    "amount": -1168.66,
+    "merchant": "Movie Theater",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "8e0c4072-66b3-4726-a74e-dd57c2a467c0",
+    "user_id": "riya",
+    "timestamp": "2025-09-23T11:34:00",
+    "amount": -1886.63,
+    "merchant": "Doctor",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "5915e475-dc71-444b-9fa5-846db2222d1e",
+    "user_id": "riya",
+    "timestamp": "2025-09-24T13:30:00",
+    "amount": -1285.06,
+    "merchant": "Uber",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "7921fa86-5bf5-49da-b9a0-d3f3f91b989a",
+    "user_id": "riya",
+    "timestamp": "2025-09-25T14:43:00",
+    "amount": -689.01,
+    "merchant": "Netflix",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "9a3c73b1-23e4-4c4c-a1ce-cc2ee2f97bef",
+    "user_id": "riya",
+    "timestamp": "2025-09-25T09:48:00",
+    "amount": -1879.74,
+    "merchant": "Electricity",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "13a343c2-2727-4b89-b91c-fb8aab708461",
+    "user_id": "riya",
+    "timestamp": "2025-09-26T16:51:00",
+    "amount": -402.79,
+    "merchant": "Pharmacy",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "67e5ed46-69c7-44d8-a58b-2607ce511b81",
+    "user_id": "riya",
+    "timestamp": "2025-09-26T18:44:00",
+    "amount": -61.68,
+    "merchant": "Salary",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "f4e202e2-70bb-495a-8b58-3dca8e4e4539",
+    "user_id": "riya",
+    "timestamp": "2025-09-27T23:08:00",
+    "amount": -1741.15,
+    "merchant": "Water",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "6f773a87-0174-4657-8b49-42a2bd60248e",
+    "user_id": "riya",
+    "timestamp": "2025-09-27T14:41:00",
+    "amount": -436.01,
+    "merchant": "Auto Rickshaw",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "0738b37e-055a-4a63-8478-5dbd91dba45d",
+    "user_id": "riya",
+    "timestamp": "2025-09-28T12:54:00",
+    "amount": -126.78,
+    "merchant": "Electricity",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "7645618f-24e8-4805-bebf-df6b9ff1cf48",
+    "user_id": "riya",
+    "timestamp": "2025-09-29T11:25:00",
+    "amount": -157.02,
+    "merchant": "Course",
+    "category": "education",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "f8b53f61-e5de-4109-a592-d9e6365fc7b8",
+    "user_id": "riya",
+    "timestamp": "2025-09-30T14:57:00",
+    "amount": -573.23,
+    "merchant": "Books",
+    "category": "education",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "a50449e2-9a82-48eb-a376-aaaa03846e84",
+    "user_id": "riya",
+    "timestamp": "2025-09-30T08:22:00",
+    "amount": -1733.78,
+    "merchant": "Domino's",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "1d3ea9e9-bbb2-48d7-b731-a5e951b3c656",
+    "user_id": "riya",
+    "timestamp": "2025-09-30T16:03:00",
+    "amount": 3985.91,
+    "merchant": "Freelance",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "24d89185-1f3e-45d4-9f8a-5bce17fbc1fb",
+    "user_id": "riya",
+    "timestamp": "2025-10-01T17:17:00",
+    "amount": -1819.62,
+    "merchant": "Doctor",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "69370c61-479b-4adb-8918-2ccc5f9389c6",
+    "user_id": "riya",
+    "timestamp": "2025-10-01T11:09:00",
+    "amount": -1995.12,
+    "merchant": "Metro",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "c3908646-8809-454d-acab-ed76e16d6427",
+    "user_id": "riya",
+    "timestamp": "2025-10-02T21:13:00",
+    "amount": 1569.6,
+    "merchant": "Salary",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "2fefd576-a95d-45b9-8e67-0a4aa4a6ace5",
+    "user_id": "riya",
+    "timestamp": "2025-10-02T07:06:00",
+    "amount": 3227.29,
+    "merchant": "Freelance",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "e92ed974-0d2f-4ca2-8ae3-61d7ae383dc5",
+    "user_id": "riya",
+    "timestamp": "2025-10-03T12:50:00",
+    "amount": -213.9,
+    "merchant": "Big Bazaar",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "1ea82567-64c7-4a83-a701-080b7f8d602c",
+    "user_id": "riya",
+    "timestamp": "2025-10-03T21:41:00",
+    "amount": 3821.28,
+    "merchant": "Salary",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "53a93894-c98b-48ba-bf04-16e0a49631e1",
+    "user_id": "riya",
+    "timestamp": "2025-10-03T16:27:00",
+    "amount": -1704.99,
+    "merchant": "Zomato",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "0e44242e-35fb-41ab-9d3b-00eca29a2a57",
+    "user_id": "riya",
+    "timestamp": "2025-10-04T21:52:00",
+    "amount": -553.43,
+    "merchant": "Myntra",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "c9fbc400-bdad-40a6-9905-6020cf2a3277",
+    "user_id": "riya",
+    "timestamp": "2025-10-05T08:58:00",
+    "amount": -332.67,
+    "merchant": "Metro",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "ce4b3531-1165-4d66-8e2e-430d716860cb",
+    "user_id": "riya",
+    "timestamp": "2025-10-05T11:30:00",
+    "amount": -1356.19,
+    "merchant": "McDonald's",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "53e6a741-6e5c-4144-a2a0-ea7f4764e05a",
+    "user_id": "riya",
+    "timestamp": "2025-10-05T08:05:00",
+    "amount": -749.13,
+    "merchant": "Swiggy",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "bd2e4786-2a57-4457-8e12-0b0438b11467",
+    "user_id": "riya",
+    "timestamp": "2025-10-06T14:04:00",
+    "amount": -1182.21,
+    "merchant": "Myntra",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "5d4d2281-5011-40f9-a7b2-e4cb8b722ed2",
+    "user_id": "riya",
+    "timestamp": "2025-10-06T08:18:00",
+    "amount": -1063.06,
+    "merchant": "Netflix",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "da16147b-b5ae-4f98-adb7-a5eabab1308e",
+    "user_id": "riya",
+    "timestamp": "2025-10-07T07:57:00",
+    "amount": -984.45,
+    "merchant": "Spotify",
+    "category": "entertainment",
+    "raw_text": "click this link to claim reward",
+    "source": "demo"
+  },
+  {
+    "transaction_id": "0b8bdbb3-07df-4fcc-851a-63ae3bcf58f2",
+    "user_id": "riya",
+    "timestamp": "2025-10-08T21:34:00",
+    "amount": -777.21,
+    "merchant": "Pharmacy",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "d3f82f69-02dc-43c6-a081-ae4c42bdf7be",
+    "user_id": "riya",
+    "timestamp": "2025-10-09T22:20:00",
+    "amount": 1068.88,
+    "merchant": "Cashback",
+    "category": "education",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "cba29abb-6e63-46d7-8d95-b14ae50af8e7",
+    "user_id": "riya",
+    "timestamp": "2025-10-09T10:23:00",
+    "amount": -1050.35,
+    "merchant": "Movie Theater",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "b72ab0ad-7019-40ff-a795-8ea9bc697c50",
+    "user_id": "riya",
+    "timestamp": "2025-10-10T16:37:00",
+    "amount": -94.45,
+    "merchant": "Big Bazaar",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "c6f085d2-385b-4c61-9d18-6ae56001cc8f",
+    "user_id": "riya",
+    "timestamp": "2025-10-10T08:11:00",
+    "amount": -590.64,
+    "merchant": "Water",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "29bf26b6-8300-4dd2-9966-7c90129e1e4d",
+    "user_id": "riya",
+    "timestamp": "2025-10-11T18:10:00",
+    "amount": 4857.49,
+    "merchant": "Gig Payment",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "f85d3f2c-86f0-4318-b34b-aa874a907cdb",
+    "user_id": "riya",
+    "timestamp": "2025-10-12T20:57:00",
+    "amount": -1219.56,
+    "merchant": "Hospital",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "6c92f787-cc4e-4683-94cd-8ea34b5afb0a",
+    "user_id": "riya",
+    "timestamp": "2025-10-12T23:54:00",
+    "amount": -1081.05,
+    "merchant": "Uber",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "b23ab446-4c7a-4e98-8fe2-612294a5b5d3",
+    "user_id": "riya",
+    "timestamp": "2025-10-12T08:45:00",
+    "amount": -1847.56,
+    "merchant": "Electricity",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "dd0c66bb-468e-46ab-9f5f-e65eae13310b",
+    "user_id": "suresh",
+    "timestamp": "2025-09-13T12:46:00",
+    "amount": -1995.04,
+    "merchant": "Movie Theater",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "5633612c-9ab3-4acf-87b4-781c05c29249",
+    "user_id": "suresh",
+    "timestamp": "2025-09-13T16:17:00",
+    "amount": -1188.71,
+    "merchant": "Tuition",
+    "category": "education",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "49c31e81-40ea-4ab6-9513-e4e9a2639631",
+    "user_id": "suresh",
+    "timestamp": "2025-09-14T21:52:00",
+    "amount": -1019.24,
+    "merchant": "Amazon",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "519863a6-e357-4d18-ac65-8222f8ca0e31",
+    "user_id": "suresh",
+    "timestamp": "2025-09-14T21:55:00",
+    "amount": -1484.8,
+    "merchant": "Netflix",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "750c632c-e30e-457c-8efb-198e6aa7c6e5",
+    "user_id": "suresh",
+    "timestamp": "2025-09-15T09:35:00",
+    "amount": 4544.72,
+    "merchant": "Refund",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "1198e343-851c-4f76-a385-139f2ad9e2cf",
+    "user_id": "suresh",
+    "timestamp": "2025-09-16T21:00:00",
+    "amount": -761.46,
+    "merchant": "Refund",
+    "category": "food",
+    "raw_text": "urgent payment required",
+    "source": "demo"
+  },
+  {
+    "transaction_id": "36733a63-8c9a-41df-9a0e-3048f7e6604b",
+    "user_id": "suresh",
+    "timestamp": "2025-09-16T07:33:00",
+    "amount": -287.16,
+    "merchant": "Myntra",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "3d2cd615-1d50-468f-95d0-845b42348a3d",
+    "user_id": "suresh",
+    "timestamp": "2025-09-16T07:30:00",
+    "amount": -788.99,
+    "merchant": "Cafe Coffee Day",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "b39f4d8d-7b74-499f-b1f6-1edfde4d73ed",
+    "user_id": "suresh",
+    "timestamp": "2025-09-17T15:11:00",
+    "amount": -1380.65,
+    "merchant": "Refund",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "b1541afe-f950-4bd0-9cae-bcd31476e440",
+    "user_id": "suresh",
+    "timestamp": "2025-09-17T18:37:00",
+    "amount": -1794.92,
+    "merchant": "Cashback",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "09a77a0e-2a7d-494d-bb04-a65f420182f1",
+    "user_id": "suresh",
+    "timestamp": "2025-09-18T08:03:00",
+    "amount": -660.61,
+    "merchant": "Flipkart",
+    "category": "shopping",
+    "raw_text": "unauthorized transaction detected",
+    "source": "demo"
+  },
+  {
+    "transaction_id": "0796e2bf-8208-4d77-a87d-9954e0d29089",
+    "user_id": "suresh",
+    "timestamp": "2025-09-19T11:06:00",
+    "amount": 4322.3,
+    "merchant": "Salary",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "d6a8e8ba-aeaf-4461-abf9-bb8198754cce",
+    "user_id": "suresh",
+    "timestamp": "2025-09-19T10:17:00",
+    "amount": 3980.74,
+    "merchant": "Gig Payment",
+    "category": "education",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "4d1371ad-cb20-4aab-ba8f-5031db3b37ab",
+    "user_id": "suresh",
+    "timestamp": "2025-09-20T10:33:00",
+    "amount": -697.53,
+    "merchant": "Cafe Coffee Day",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "a20b5034-1a98-4494-926c-ad231539945a",
+    "user_id": "suresh",
+    "timestamp": "2025-09-20T19:26:00",
+    "amount": -339.34,
+    "merchant": "Movie Theater",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "c22cb24b-b088-4b98-b1ec-8412bd952be8",
+    "user_id": "suresh",
+    "timestamp": "2025-09-20T09:35:00",
+    "amount": -1979.02,
+    "merchant": "Netflix",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "5382614f-aa9c-4aa4-98c6-e0b642087682",
+    "user_id": "suresh",
+    "timestamp": "2025-09-21T06:16:00",
+    "amount": -1769.54,
+    "merchant": "Auto Rickshaw",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "e4edcfc0-680e-43e2-bc63-500969e13bb2",
+    "user_id": "suresh",
+    "timestamp": "2025-09-21T10:23:00",
+    "amount": -205.33,
+    "merchant": "Ola",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "b5407af1-1f56-4673-884a-199a6f5c4e01",
+    "user_id": "suresh",
+    "timestamp": "2025-09-22T18:49:00",
+    "amount": -943.0,
+    "merchant": "Auto Rickshaw",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "dc952066-3029-4f98-a8ac-2ac8ae1e977c",
+    "user_id": "suresh",
+    "timestamp": "2025-09-22T20:31:00",
+    "amount": -1287.91,
+    "merchant": "Pharmacy",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "325996bc-ce52-482b-8af0-2aca0b4da4d9",
+    "user_id": "suresh",
+    "timestamp": "2025-09-23T13:31:00",
+    "amount": -1465.36,
+    "merchant": "Gig Payment",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "db85fc6b-f932-4994-b3d3-f82c10b7f0b7",
+    "user_id": "suresh",
+    "timestamp": "2025-09-24T13:20:00",
+    "amount": -922.44,
+    "merchant": "Course",
+    "category": "education",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "8c76a051-1d3d-44d4-b5a7-a6124bd70a33",
+    "user_id": "suresh",
+    "timestamp": "2025-09-24T23:21:00",
+    "amount": -498.89,
+    "merchant": "Lab Test",
+    "category": "healthcare",
+    "raw_text": "urgent payment required",
+    "source": "demo"
+  },
+  {
+    "transaction_id": "8738f9d4-87e0-4cc2-9557-6fdd0c320ec5",
+    "user_id": "suresh",
+    "timestamp": "2025-09-25T16:11:00",
+    "amount": -68.39,
+    "merchant": "Movie Theater",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "8e9ed65e-25df-42a2-aef4-799179f4081b",
+    "user_id": "suresh",
+    "timestamp": "2025-09-25T13:37:00",
+    "amount": -155.27,
+    "merchant": "Amazon Prime",
+    "category": "entertainment",
+    "raw_text": "your account will be suspended",
+    "source": "demo"
+  },
+  {
+    "transaction_id": "ddf6a839-9f60-4865-871c-12af27f5773d",
+    "user_id": "suresh",
+    "timestamp": "2025-09-26T19:29:00",
+    "amount": -1291.3,
+    "merchant": "Swiggy",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "4710e98d-f0b6-4f1b-a21d-960163ac344d",
+    "user_id": "suresh",
+    "timestamp": "2025-09-26T08:21:00",
+    "amount": 3659.52,
+    "merchant": "Freelance",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "57358b3d-6636-44dc-8fc9-0f637164744d",
+    "user_id": "suresh",
+    "timestamp": "2025-09-26T07:15:00",
+    "amount": -1487.8,
+    "merchant": "Amazon",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "b845f564-20f5-43b1-80f8-8c012e8f4724",
+    "user_id": "suresh",
+    "timestamp": "2025-09-27T20:10:00",
+    "amount": -1542.26,
+    "merchant": "Lab Test",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "ec2c81a1-9112-43d0-ade6-a1549660c827",
+    "user_id": "suresh",
+    "timestamp": "2025-09-27T07:53:00",
+    "amount": -1771.81,
+    "merchant": "Gas",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "89da2383-810f-4730-9b88-2ce28cf054f9",
+    "user_id": "suresh",
+    "timestamp": "2025-09-27T06:42:00",
+    "amount": -377.66,
+    "merchant": "Cashback",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "0ac18a55-59a8-40a7-9a13-c97a022a4a7b",
+    "user_id": "suresh",
+    "timestamp": "2025-09-28T11:10:00",
+    "amount": -1501.31,
+    "merchant": "Freelance",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "e687d745-f923-41dd-a430-8d6844c3f704",
+    "user_id": "suresh",
+    "timestamp": "2025-09-29T19:38:00",
+    "amount": -1684.14,
+    "merchant": "Netflix",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "ebbca03b-30c3-417c-a24b-62e02b7cfa6e",
+    "user_id": "suresh",
+    "timestamp": "2025-09-30T12:54:00",
+    "amount": -1806.69,
+    "merchant": "Gaming",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "bba4c54b-53c6-4211-9209-3a1916ad4faa",
+    "user_id": "suresh",
+    "timestamp": "2025-09-30T10:14:00",
+    "amount": -398.57,
+    "merchant": "Local Store",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "e74eafc7-6f4f-4deb-872b-078aec326bdc",
+    "user_id": "suresh",
+    "timestamp": "2025-10-01T06:41:00",
+    "amount": -1125.27,
+    "merchant": "Cafe Coffee Day",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "faee3360-47ea-4c77-9c94-12e3e02da0f9",
+    "user_id": "suresh",
+    "timestamp": "2025-10-02T20:40:00",
+    "amount": -1084.83,
+    "merchant": "McDonald's",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "49cc7970-9933-4bd4-83dd-0a0f93b3f58d",
+    "user_id": "suresh",
+    "timestamp": "2025-10-02T08:41:00",
+    "amount": -494.6,
+    "merchant": "Mobile",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "29fb4083-f82f-4c72-8a1a-532e85341004",
+    "user_id": "suresh",
+    "timestamp": "2025-10-02T22:57:00",
+    "amount": -959.33,
+    "merchant": "Cashback",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "b33aa87e-342b-4ef1-b91d-77dea9bbd0d3",
+    "user_id": "suresh",
+    "timestamp": "2025-10-03T09:05:00",
+    "amount": 1713.18,
+    "merchant": "Salary",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "3eda7aa9-70a1-44f2-a327-b7a97d3f0b94",
+    "user_id": "suresh",
+    "timestamp": "2025-10-03T19:56:00",
+    "amount": 4139.33,
+    "merchant": "Refund",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "99b66cb3-6d1c-4c59-897a-00fa84618959",
+    "user_id": "suresh",
+    "timestamp": "2025-10-04T12:53:00",
+    "amount": -1154.92,
+    "merchant": "Netflix",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "cbdb8822-0d78-4e50-9973-f7759eb832ac",
+    "user_id": "suresh",
+    "timestamp": "2025-10-04T19:50:00",
+    "amount": -97.37,
+    "merchant": "Doctor",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "78ee6098-b389-4af4-8b47-54d912583638",
+    "user_id": "suresh",
+    "timestamp": "2025-10-04T17:14:00",
+    "amount": -694.11,
+    "merchant": "Flipkart",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "430d6a5f-e379-4c86-a02d-895f20d7082b",
+    "user_id": "suresh",
+    "timestamp": "2025-10-05T07:40:00",
+    "amount": -351.83,
+    "merchant": "Gas",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "c7cf070d-6180-4e84-8a8d-4394de3042b5",
+    "user_id": "suresh",
+    "timestamp": "2025-10-06T17:48:00",
+    "amount": -477.59,
+    "merchant": "Refund",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "e7720947-8d57-4fe2-94fc-ccaccea193fc",
+    "user_id": "suresh",
+    "timestamp": "2025-10-06T21:29:00",
+    "amount": -909.91,
+    "merchant": "Mobile",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "01d15db9-53a2-468b-b1d3-4fa7fea22556",
+    "user_id": "suresh",
+    "timestamp": "2025-10-06T23:10:00",
+    "amount": -1805.35,
+    "merchant": "Lab Test",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "8d41a686-6739-4425-8948-031e5a6da836",
+    "user_id": "suresh",
+    "timestamp": "2025-10-07T11:48:00",
+    "amount": -1840.21,
+    "merchant": "Mobile",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "d8500097-2c99-4507-8841-5b2bfcaa9ac3",
+    "user_id": "suresh",
+    "timestamp": "2025-10-07T22:24:00",
+    "amount": -391.04,
+    "merchant": "Spotify",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "9a8c5b72-032a-41af-9773-a1e86eb01ba5",
+    "user_id": "suresh",
+    "timestamp": "2025-10-07T12:39:00",
+    "amount": -1308.39,
+    "merchant": "Movie Theater",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "07f918fb-8ae0-429c-87e2-18670da5b40d",
+    "user_id": "suresh",
+    "timestamp": "2025-10-08T08:40:00",
+    "amount": 948.77,
+    "merchant": "Gig Payment",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "4eef768e-b35c-494d-b83c-9a5e39dd8a5b",
+    "user_id": "suresh",
+    "timestamp": "2025-10-08T09:41:00",
+    "amount": -1409.31,
+    "merchant": "Stationery",
+    "category": "education",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "af2b2ef8-ef00-44e6-bf18-109174bfbc63",
+    "user_id": "suresh",
+    "timestamp": "2025-10-08T22:20:00",
+    "amount": -1368.04,
+    "merchant": "Local Restaurant",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "91836b7f-bcfe-4f19-a369-aa430e21d0b1",
+    "user_id": "suresh",
+    "timestamp": "2025-10-09T21:45:00",
+    "amount": -1402.77,
+    "merchant": "Stationery",
+    "category": "education",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "968fe0ea-5d40-4eff-a4c8-46893ad9cc7d",
+    "user_id": "suresh",
+    "timestamp": "2025-10-09T10:07:00",
+    "amount": -380.82,
+    "merchant": "Stationery",
+    "category": "education",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "27de5c65-6a88-4dca-8076-166b46aa022a",
+    "user_id": "suresh",
+    "timestamp": "2025-10-10T15:35:00",
+    "amount": -629.16,
+    "merchant": "Ola",
+    "category": "transport",
+    "raw_text": "verify your UPI PIN immediately",
+    "source": "demo"
+  },
+  {
+    "transaction_id": "7f3a0ed5-3a7f-48c3-b385-0f3a8e21edea",
+    "user_id": "suresh",
+    "timestamp": "2025-10-10T22:18:00",
+    "amount": -1440.6,
+    "merchant": "Bus",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "869f2397-40a8-4016-875e-e687090edb39",
+    "user_id": "suresh",
+    "timestamp": "2025-10-10T22:19:00",
+    "amount": -997.68,
+    "merchant": "Big Bazaar",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "acff4028-9dfc-4377-8eab-304346ab4f91",
+    "user_id": "suresh",
+    "timestamp": "2025-10-11T18:34:00",
+    "amount": -844.78,
+    "merchant": "Hospital",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "69154edb-9d4c-4741-b6b3-b172a828fae9",
+    "user_id": "suresh",
+    "timestamp": "2025-10-11T06:58:00",
+    "amount": -1168.11,
+    "merchant": "Water",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "c14ac351-351a-4c8b-b823-4c0105e86191",
+    "user_id": "suresh",
+    "timestamp": "2025-10-11T11:47:00",
+    "amount": -1543.94,
+    "merchant": "Salary",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "24f152fe-f627-4f1e-a223-4b6d48da7c85",
+    "user_id": "suresh",
+    "timestamp": "2025-10-12T21:14:00",
+    "amount": -781.93,
+    "merchant": "Spotify",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "afad1b40-a64f-47bf-a128-a64ff156ddea",
+    "user_id": "suresh",
+    "timestamp": "2025-10-12T10:18:00",
+    "amount": -795.84,
+    "merchant": "Doctor",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "586949cd-c62e-4b31-a92a-523fc3194b08",
+    "user_id": "suresh",
+    "timestamp": "2025-10-12T10:43:00",
+    "amount": -142.55,
+    "merchant": "Pharmacy",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "a3701ce0-25fb-44b9-b461-8807864bc4d6",
+    "user_id": "meera",
+    "timestamp": "2025-09-13T17:12:00",
+    "amount": -1920.78,
+    "merchant": "Spotify",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "a32d2a72-2dad-44eb-96c3-d870d5779d7e",
+    "user_id": "meera",
+    "timestamp": "2025-09-14T09:31:00",
+    "amount": -1332.39,
+    "merchant": "Gas",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "e9c4179f-f01e-4773-b4ea-5834d3314b37",
+    "user_id": "meera",
+    "timestamp": "2025-09-14T08:01:00",
+    "amount": -892.61,
+    "merchant": "Gas",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "a9a1fc45-22c0-4be0-95c9-178dddc15221",
+    "user_id": "meera",
+    "timestamp": "2025-09-14T19:52:00",
+    "amount": -1477.66,
+    "merchant": "Amazon Prime",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "c3093a2d-f42d-46f7-9697-60c039ffd557",
+    "user_id": "meera",
+    "timestamp": "2025-09-15T20:09:00",
+    "amount": -1999.36,
+    "merchant": "Amazon",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "14be6452-650d-455f-9a0f-155efd45c47a",
+    "user_id": "meera",
+    "timestamp": "2025-09-15T08:24:00",
+    "amount": -1852.3,
+    "merchant": "Freelance",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "7af3c542-56c8-400f-9609-2061f809356d",
+    "user_id": "meera",
+    "timestamp": "2025-09-16T07:07:00",
+    "amount": -1726.63,
+    "merchant": "Doctor",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "9c2a6a3f-42ae-4439-9212-849ff16411d8",
+    "user_id": "meera",
+    "timestamp": "2025-09-16T21:40:00",
+    "amount": -1795.84,
+    "merchant": "Big Bazaar",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "0029c82e-fb7f-40ba-86dd-c2a9cf6d2178",
+    "user_id": "meera",
+    "timestamp": "2025-09-16T18:41:00",
+    "amount": -453.37,
+    "merchant": "Cashback",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "bfe663dc-c2eb-45b4-980b-28d6194c75ec",
+    "user_id": "meera",
+    "timestamp": "2025-09-17T13:32:00",
+    "amount": -1676.35,
+    "merchant": "Doctor",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "c904cd52-ce82-4612-b737-1621777e66e0",
+    "user_id": "meera",
+    "timestamp": "2025-09-17T07:51:00",
+    "amount": -1345.66,
+    "merchant": "Myntra",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "ed41ea92-23e3-4606-a663-c37bd070c094",
+    "user_id": "meera",
+    "timestamp": "2025-09-17T18:05:00",
+    "amount": -374.1,
+    "merchant": "Local Restaurant",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "5f101fec-122a-4e54-822a-654f5962d4a0",
+    "user_id": "meera",
+    "timestamp": "2025-09-18T19:10:00",
+    "amount": 3652.92,
+    "merchant": "Freelance",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "31e7cf6c-8067-4ba3-a20d-f9e6fd102e88",
+    "user_id": "meera",
+    "timestamp": "2025-09-19T13:04:00",
+    "amount": 3438.2,
+    "merchant": "Cashback",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "d906ff5a-84e4-4ab5-b97c-b676f2ecac3c",
+    "user_id": "meera",
+    "timestamp": "2025-09-20T23:12:00",
+    "amount": -1099.31,
+    "merchant": "Lab Test",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "b433073d-9345-4e78-ac9e-4c72b5b0a5c7",
+    "user_id": "meera",
+    "timestamp": "2025-09-20T12:23:00",
+    "amount": -410.49,
+    "merchant": "Hospital",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "039f93b7-77c6-4033-8c5f-732484573775",
+    "user_id": "meera",
+    "timestamp": "2025-09-20T15:38:00",
+    "amount": -893.65,
+    "merchant": "Salary",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "5c925975-97b5-4c0f-b158-d1c6ca3a60cf",
+    "user_id": "meera",
+    "timestamp": "2025-09-21T10:46:00",
+    "amount": -575.47,
+    "merchant": "Bus",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "6ab5cb26-16bf-4298-849c-605ba844ea7f",
+    "user_id": "meera",
+    "timestamp": "2025-09-22T13:35:00",
+    "amount": -691.93,
+    "merchant": "Gaming",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "b3689724-4646-418d-94d9-baf9f06147e8",
+    "user_id": "meera",
+    "timestamp": "2025-09-22T23:27:00",
+    "amount": -862.55,
+    "merchant": "Metro",
+    "category": "transport",
+    "raw_text": "verify your UPI PIN immediately",
+    "source": "demo"
+  },
+  {
+    "transaction_id": "422d4647-cf85-46ff-b826-af994a99c9fe",
+    "user_id": "meera",
+    "timestamp": "2025-09-22T08:55:00",
+    "amount": -279.76,
+    "merchant": "Amazon",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "4536c2ef-836b-4d09-82f4-48684aa28584",
+    "user_id": "meera",
+    "timestamp": "2025-09-23T20:57:00",
+    "amount": -1631.48,
+    "merchant": "Spotify",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "406678be-033e-4efd-95f8-849128aeba93",
+    "user_id": "meera",
+    "timestamp": "2025-09-23T17:03:00",
+    "amount": -1396.25,
+    "merchant": "Gas",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "b21d5fac-e3ce-4df8-aec2-fba87960e1b4",
+    "user_id": "meera",
+    "timestamp": "2025-09-24T14:11:00",
+    "amount": 2296.17,
+    "merchant": "Freelance",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "8195e2cf-6421-41f5-8d88-63572c0829bc",
+    "user_id": "meera",
+    "timestamp": "2025-09-25T19:47:00",
+    "amount": -1004.77,
+    "merchant": "Water",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "6ec237ac-86e0-48a3-aba2-525f76470c03",
+    "user_id": "meera",
+    "timestamp": "2025-09-25T22:13:00",
+    "amount": -166.11,
+    "merchant": "Local Store",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "8fa9fd7c-5ede-4632-9f84-c54127b0e5f2",
+    "user_id": "meera",
+    "timestamp": "2025-09-25T15:56:00",
+    "amount": 2065.37,
+    "merchant": "Cashback",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "c5390770-76bf-4528-9265-ba2ee2490858",
+    "user_id": "meera",
+    "timestamp": "2025-09-26T20:37:00",
+    "amount": -905.07,
+    "merchant": "Bus",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "8416dceb-7a5e-496d-8275-f385a154c01b",
+    "user_id": "meera",
+    "timestamp": "2025-09-26T16:41:00",
+    "amount": -722.16,
+    "merchant": "Netflix",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "1a760ce9-3be5-49b7-88fa-73d5bebf5f23",
+    "user_id": "meera",
+    "timestamp": "2025-09-27T22:39:00",
+    "amount": -1879.54,
+    "merchant": "Salary",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "f5179d44-e739-455f-a9be-8ac96f4d2dd0",
+    "user_id": "meera",
+    "timestamp": "2025-09-27T23:49:00",
+    "amount": -265.43,
+    "merchant": "Books",
+    "category": "education",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "817b99af-510c-4546-ae02-fcde84a6b5a6",
+    "user_id": "meera",
+    "timestamp": "2025-09-28T14:36:00",
+    "amount": -1957.71,
+    "merchant": "Zomato",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "21b63cd9-c4b5-4c75-9d5e-91b230f00c97",
+    "user_id": "meera",
+    "timestamp": "2025-09-29T06:14:00",
+    "amount": -522.02,
+    "merchant": "Movie Theater",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "a543e5f9-8653-4387-85cd-38bdca175e88",
+    "user_id": "meera",
+    "timestamp": "2025-09-29T08:26:00",
+    "amount": -1645.72,
+    "merchant": "Electricity",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "01fd892f-be64-45e0-a18b-b3cacd228997",
+    "user_id": "meera",
+    "timestamp": "2025-09-30T21:17:00",
+    "amount": -1890.61,
+    "merchant": "Pharmacy",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "1f9f4d4c-d8d1-4bc8-849c-aa4cae48808c",
+    "user_id": "meera",
+    "timestamp": "2025-09-30T23:19:00",
+    "amount": 3494.01,
+    "merchant": "Salary",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "49777a2b-67fa-424b-b91a-32d7fb1a5553",
+    "user_id": "meera",
+    "timestamp": "2025-10-01T21:54:00",
+    "amount": -163.11,
+    "merchant": "Pharmacy",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "89480953-30eb-4da9-8678-e0adc1f5b8f4",
+    "user_id": "meera",
+    "timestamp": "2025-10-01T16:31:00",
+    "amount": -452.13,
+    "merchant": "Swiggy",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "11204ca2-944c-4276-92e7-912e66d738d7",
+    "user_id": "meera",
+    "timestamp": "2025-10-02T23:00:00",
+    "amount": -1615.03,
+    "merchant": "Gas",
+    "category": "bills",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "f76fda06-e6b5-4b20-9000-fce2c1a50a1b",
+    "user_id": "meera",
+    "timestamp": "2025-10-02T20:02:00",
+    "amount": -1100.05,
+    "merchant": "Ola",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "bc79838b-6495-4b0b-989b-92e291280c2e",
+    "user_id": "meera",
+    "timestamp": "2025-10-03T13:14:00",
+    "amount": -1300.35,
+    "merchant": "Gig Payment",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "d0ad9a0c-f931-40b2-abee-97c620382efa",
+    "user_id": "meera",
+    "timestamp": "2025-10-03T20:42:00",
+    "amount": 954.21,
+    "merchant": "Cashback",
+    "category": "education",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "4c909a48-4339-4ea6-a41a-03f7904c919b",
+    "user_id": "meera",
+    "timestamp": "2025-10-03T16:10:00",
+    "amount": 2742.38,
+    "merchant": "Gig Payment",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "90b3563f-de42-42f3-b271-51759c158abf",
+    "user_id": "meera",
+    "timestamp": "2025-10-04T15:19:00",
+    "amount": -839.25,
+    "merchant": "Domino's",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "8b69378c-62f4-4d96-afd0-b9ca8263d89f",
+    "user_id": "meera",
+    "timestamp": "2025-10-04T12:49:00",
+    "amount": -419.7,
+    "merchant": "Cafe Coffee Day",
+    "category": "food",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "15984bad-09fd-40c7-bb7b-fb71caf923d4",
+    "user_id": "meera",
+    "timestamp": "2025-10-04T09:51:00",
+    "amount": 1814.42,
+    "merchant": "Freelance",
+    "category": "healthcare",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "b7f7dfc1-2651-4a61-af6c-e25ee7b7d15e",
+    "user_id": "meera",
+    "timestamp": "2025-10-05T14:48:00",
+    "amount": -1258.48,
+    "merchant": "Freelance",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "9adcac75-f73f-45b2-842e-a0646d707b19",
+    "user_id": "meera",
+    "timestamp": "2025-10-06T20:25:00",
+    "amount": 1861.88,
+    "merchant": "Refund",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "cabbe855-b78e-4f00-9b76-c6c5e652deed",
+    "user_id": "meera",
+    "timestamp": "2025-10-07T11:08:00",
+    "amount": -322.65,
+    "merchant": "Auto Rickshaw",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "41597ea6-427f-4da2-b61f-b7298f588493",
+    "user_id": "meera",
+    "timestamp": "2025-10-07T08:30:00",
+    "amount": -549.34,
+    "merchant": "Ola",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "0f6e8f18-f0e7-4267-b6ef-09dc38e10da1",
+    "user_id": "meera",
+    "timestamp": "2025-10-07T18:14:00",
+    "amount": -1497.17,
+    "merchant": "Amazon Prime",
+    "category": "entertainment",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "a769a018-e572-43d5-bbff-829da9a627cb",
+    "user_id": "meera",
+    "timestamp": "2025-10-08T07:07:00",
+    "amount": -1494.12,
+    "merchant": "Bus",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "ffe5289e-0f0c-4079-82b8-4c10d4d88063",
+    "user_id": "meera",
+    "timestamp": "2025-10-08T16:33:00",
+    "amount": -1228.05,
+    "merchant": "Stationery",
+    "category": "education",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "7f48e202-6130-4528-b908-c17a708a1ed4",
+    "user_id": "meera",
+    "timestamp": "2025-10-08T14:22:00",
+    "amount": -1632.31,
+    "merchant": "Uber",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "c2752490-daed-4938-9681-2dc59307a589",
+    "user_id": "meera",
+    "timestamp": "2025-10-09T20:32:00",
+    "amount": -623.27,
+    "merchant": "Local Store",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "3ea25bd7-acf1-4f33-a7ae-2a51a290cf98",
+    "user_id": "meera",
+    "timestamp": "2025-10-10T21:33:00",
+    "amount": -1784.84,
+    "merchant": "Gig Payment",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "27e621e7-f7c2-4f44-bbad-b6b4a482deda",
+    "user_id": "meera",
+    "timestamp": "2025-10-11T16:54:00",
+    "amount": -1738.54,
+    "merchant": "Ola",
+    "category": "transport",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "6f4799e2-b291-4634-8f0f-dcd13c354506",
+    "user_id": "meera",
+    "timestamp": "2025-10-12T08:38:00",
+    "amount": -780.58,
+    "merchant": "Local Store",
+    "category": "shopping",
+    "raw_text": null,
+    "source": "demo"
+  },
+  {
+    "transaction_id": "cfaa792a-c4e4-4811-ae34-68aa5bc64f73",
+    "user_id": "meera",
+    "timestamp": "2025-10-12T14:02:00",
+    "amount": -662.78,
+    "merchant": "Zomato",
+    "category": "food",
+    "raw_text": "verify your UPI PIN immediately",
+    "source": "demo"
+  },
+  {
+    "transaction_id": "7e77014a-d4a2-4565-8b64-a51f2d8b90b3",
+    "user_id": "meera",
+    "timestamp": "2025-10-12T14:50:00",
+    "amount": -887.36,
+    "merchant": "Salary",
+    "category": "income",
+    "raw_text": null,
+    "source": "demo"
+  }
+]

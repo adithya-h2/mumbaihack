@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ali",
+    "name": "Ali Ahmed",
+    "role": "Gig Worker",
+    "phone": "+91-9876543210"
+  },
+  {
+    "id": "priya",
+    "name": "Priya Sharma",
+    "role": "Student",
+    "phone": "+91-9876543211"
+  },
+  {
+    "id": "riya",
+    "name": "Riya Patel",
+    "role": "Freelancer",
+    "phone": "+91-9876543212"
+  },
+  {
+    "id": "suresh",
+    "name": "Suresh Kumar",
+    "role": "Driver",
+    "phone": "+91-9876543213"
+  },
+  {
+    "id": "meera",
+    "name": "Meera Singh",
+    "role": "Teacher",
+    "phone": "+91-9876543214"
+  }
+]

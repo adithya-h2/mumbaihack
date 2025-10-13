@@ -1,0 +1,87 @@
+[
+  {
+    "method": "POST",
+    "url": "http://localhost:8000/ingest",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "transaction_id": "cf0d505d-ef48-4f91-bd8c-b18e596cbe0a",
+      "user_id": "ali",
+      "timestamp": "2025-09-13T12:56:00",
+      "amount": -1463.25,
+      "merchant": "Course",
+      "category": "education",
+      "raw_text": null,
+      "source": "demo"
+    }
+  },
+  {
+    "method": "POST",
+    "url": "http://localhost:8000/ingest",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "transaction_id": "10fd26f2-a559-47e0-b8d0-f87d949d7f8d",
+      "user_id": "ali",
+      "timestamp": "2025-09-13T16:23:00",
+      "amount": -1874.76,
+      "merchant": "Lab Test",
+      "category": "healthcare",
+      "raw_text": null,
+      "source": "demo"
+    }
+  },
+  {
+    "method": "POST",
+    "url": "http://localhost:8000/ingest",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "transaction_id": "e1eca767-7d7e-46e8-a5bd-32446c1a5dae",
+      "user_id": "ali",
+      "timestamp": "2025-09-14T21:07:00",
+      "amount": -1099.17,
+      "merchant": "Local Store",
+      "category": "shopping",
+      "raw_text": null,
+      "source": "demo"
+    }
+  },
+  {
+    "method": "POST",
+    "url": "http://localhost:8000/ingest",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "transaction_id": "e8314b57-6d23-4e46-ad6e-5bf3abb632d2",
+      "user_id": "ali",
+      "timestamp": "2025-09-15T22:03:00",
+      "amount": -251.87,
+      "merchant": "Zomato",
+      "category": "food",
+      "raw_text": null,
+      "source": "demo"
+    }
+  },
+  {
+    "method": "POST",
+    "url": "http://localhost:8000/ingest",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "transaction_id": "fafb73df-7396-46a8-a087-0371b3c314f3",
+      "user_id": "ali",
+      "timestamp": "2025-09-16T07:00:00",
+      "amount": 2523.72,
+      "merchant": "Cashback",
+      "category": "education",
+      "raw_text": null,
+      "source": "demo"
+    }
+  }
+]

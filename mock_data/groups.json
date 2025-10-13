@@ -1,0 +1,40 @@
+[
+  {
+    "id": "dde9af98-d707-448b-afed-67f6b0eabf61",
+    "name": "Mumbai Trip Fund",
+    "description": "Saving for our annual Mumbai trip with friends",
+    "target_amount": 10000,
+    "target_date": "2025-12-12T09:11:02.395988",
+    "created_by": "ali",
+    "members": [
+      "ali",
+      "priya",
+      "riya"
+    ]
+  },
+  {
+    "id": "d7b92102-a553-473d-a46d-1bb55a34c5b9",
+    "name": "Emergency Fund",
+    "description": "Building emergency savings together for financial security",
+    "target_amount": 25000,
+    "target_date": "2026-02-10T09:11:02.396001",
+    "created_by": "priya",
+    "members": [
+      "priya",
+      "suresh",
+      "meera"
+    ]
+  },
+  {
+    "id": "e1b0fed7-7f90-4951-b266-77d8b7283b29",
+    "name": "Festival Savings",
+    "description": "Saving for Diwali celebrations and gifts",
+    "target_amount": 5000,
+    "target_date": "2025-11-12T09:11:02.396005",
+    "created_by": "riya",
+    "members": [
+      "riya",
+      "ali"
+    ]
+  }
+]
